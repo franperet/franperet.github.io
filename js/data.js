@@ -96,7 +96,7 @@ const PORTFOLIO = {
       ],
       tags: ["Unity", "C#", "2D", "Point & click"],
       color: "#9a9a9a",
-      cover: "assets/img/ba-noire/04.jpg",
+      cover: "assets/img/ba-noire/portada.png",
       images: [
         "assets/img/ba-noire/04.jpg",
         "assets/img/ba-noire/02.jpg",
@@ -148,7 +148,7 @@ const PORTFOLIO = {
       ],
       tags: ["Unreal Engine", "3D", "Primera persona", "Survival horror"],
       color: "#8a7a5c",
-      cover: "assets/img/lost-between-walls/02.jpg",
+      cover: "assets/img/lost-between-walls/portada.png",
       images: [
         "assets/img/lost-between-walls/02.jpg",
         "assets/img/lost-between-walls/06.jpg",
