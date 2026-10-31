@@ -43,7 +43,7 @@ const PORTFOLIO = {
       ],
       tags: ["Unity", "C#", "3D", "Co-op local"],
       color: "#ffb020",
-      cover: "assets/video/wizards-of-ages.jpg",
+      cover: "assets/img/wizards-of-ages/portada.jpg",
       images: [
         "assets/img/wizards-of-ages/01.jpg",
         "assets/img/wizards-of-ages/02.jpg",

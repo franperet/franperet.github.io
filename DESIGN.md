@@ -290,7 +290,7 @@ Quiet, solid, small-radius.
 - **State:** selected (`aria-pressed`) is solid Sky with Night River ink; unselected hover lifts border to Hairline Hover and text to Moon. Filtering replays a 0.4s pop on the shown cards.
 
 ### Tags and Badges
-Tags: 4px, Raised Panel, Hairline, Mist 0.86rem, for tool lists. Cover badges: 4px, translucent ground, hairline, uppercase label with a status dot, top-left on the cover. The P1 badge: 4px, Sky fill, 600 weight.
+Tags: 4px, Raised Panel, Hairline, Mist 0.86rem, for tool lists. Cover badges: 4px, translucent ground, hairline, uppercase label with a status dot, bottom-left on the cover (cover art often carries its title at the top). The P1 badge: 4px, Sky fill, 600 weight.
 
 ### Project Card (signature)
 A boxed card that behaves like a physical one.
