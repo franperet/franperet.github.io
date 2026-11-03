@@ -52,7 +52,7 @@ const PORTFOLIO = {
       ],
       video: "assets/video/wizards-of-ages.mp4",
       videoPoster: "assets/video/wizards-of-ages.jpg",
-      links: { play: "", code: "" }
+      links: { play: "https://franpe.itch.io/wizards-of-ages", code: "" }
     },
     {
       title: "Subject Primate",
