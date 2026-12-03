@@ -347,26 +347,6 @@ const PORTFOLIO = {
       ],
       video: "",
       links: { play: "", code: "" }
-    },
-    {
-      title: "Realidades Alteradas",
-      tagline: "Exploración en primera persona inspirada en los Backrooms.",
-      context: "Realidades Extendidas",
-      status: "En desarrollo",
-      team: "En equipo",
-      role: "Sistema de interacciones",
-      description: "Un recorrido por pasillos que parecen no terminar nunca, donde la luz importa tanto como lo que se esconde en la oscuridad. Me encargo de todo lo que el jugador puede agarrar, prender o abrir.",
-      highlights: [
-        "Sistema de interacción extensible con interfaces: sumar un objeto nuevo no obliga a tocar el código del jugador",
-        "Linterna que se levanta del piso, interruptores de luz, ventilador de techo y puertas con bisagra",
-        "Cámara de video que, al agarrarla, muestra un HUD de grabación con efectos de post-procesado"
-      ],
-      tags: ["Unity", "3D", "Primera persona", "Terror"],
-      color: "#2bb3a3",
-      cover: "",
-      images: [],
-      video: "",
-      links: { play: "", code: "" }
     }
   ],
 
