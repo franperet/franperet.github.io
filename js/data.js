@@ -58,15 +58,17 @@ const PORTFOLIO = {
       title: "Subject Primate",
       tagline: "Puzzle cooperativo en primera persona para 2 a 4 jugadores en red.",
       context: "Proyecto en equipo",
-      status: "En desarrollo",
+      status: "",
       team: "Equipo de 2",
       role: "Programación de gameplay y red",
       description: "Dos monos de laboratorio con poderes opuestos tienen que escapar juntos: uno levanta objetos y hasta a su compañero, el otro intercambia posiciones. Se juega en red, en cooperativo de a 2 o en carrera de 2 contra 2.",
       highlights: [
-        "Multijugador en red con Photon Fusion 2: crear o buscar partida, elegir personaje y jugar sincronizados",
-        "Poderes Grab y Swap pensados para que cada puzzle necesite a los dos jugadores",
-        "Nivel armado en tres zonas encadenadas: lobby, laboratorio y nivel 1",
-        "Menú principal en 3D, con los personajes en una isla"
+        "Migración de host con Photon Fusion 2: si el anfitrión se va, otro jugador toma su lugar y la partida sigue desde el mismo estado",
+        "Cloud Save con Unity Gaming Services: el progreso (puertas abiertas, armas tomadas) queda en la nube para continuar la partida después",
+        "Remote Config: valores de juego y eventos activables desde el servidor sin sacar una versión nueva, como un evento de Navidad",
+        "Salas públicas o privadas con contraseña, reconexión a la partida, chat de voz y un anfitrión que puede expulsar o banear jugadores",
+        "Panel de red con ping, jitter y pérdida de inputs, más métricas exportadas a CSV para medir la conexión",
+        "Poderes Grab y Swap pensados para que cada puzzle necesite a los dos jugadores"
       ],
       tags: ["Unity", "Photon Fusion", "3D", "Multijugador"],
       color: "#ff5a5f",
