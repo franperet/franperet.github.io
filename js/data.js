@@ -161,6 +161,35 @@ const PORTFOLIO = {
       links: { play: "https://franpe.itch.io/lost-between-walls", code: "" }
     },
     {
+      title: "META · Museo Experimental de Terror Argentino",
+      tagline: "Recorrido en realidad virtual por las leyendas del folclore argentino: arriba se mira, abajo se vive.",
+      context: "UADE · Realidades Extendidas",
+      status: "Publicado",
+      team: "Equipo de 3",
+      role: "Programación",
+      description: "El museo cerró hace rato, pero vos seguís adentro. META es un recorrido en realidad virtual para Meta Quest con dos plantas y una regla para cada una.\n\nEn la planta baja las piezas están detrás del vidrio: te acercás a cada vitrina y leés la historia del objeto. En el subsuelo las leyendas dejan de estar en exhibición: cada sala es una leyenda que hay que atravesar respetando su regla, desde apagar la linterna ante la Luz Mala hasta esconderse en un ropero mientras el Lobizón rastrea el rancho.",
+      highlights: [
+        "Cinco salas de prueba, una por leyenda: Luz Mala, Pombero, Lobizón, Familiar y una estación fantasma con un tren que te devuelve al hall",
+        "Objetos que se agarran con la mano y se llevan hasta su altar para resolver cada sala",
+        "Criaturas que reaccionan al jugador: la luz que se acerca si dejás la linterna prendida, la bestia que olfatea el escondite y el perro negro que patrulla",
+        "Vitrinas con cartelas que se activan al acercarse y mirarlas, y modelos de las criaturas hechos para el proyecto",
+        "Parte de una expansión transmedia: afiches y fichas de colección pensados para escanearse en realidad aumentada"
+      ],
+      tags: ["Unity", "C#", "3D", "VR", "Meta Quest", "Terror"],
+      color: "#b3120c",
+      cover: "assets/img/meta/portada.jpg",
+      images: [
+        "assets/img/meta/01.jpg",
+        "assets/img/meta/02.jpg",
+        "assets/img/meta/03.jpg",
+        "assets/img/meta/04.jpg",
+        "assets/img/meta/05.jpg",
+        "assets/img/meta/06.jpg"
+      ],
+      video: "TfR7HLM9-dQ",
+      links: { play: "https://franpe.itch.io/meta", code: "" }
+    },
+    {
       title: "Prisión 1984",
       tagline: "Nivel de escape de una prisión distópica inspirada en «1984», después de un motín.",
       context: "UADE · Level Design II",
