@@ -178,7 +178,7 @@ Dark only, by the user's decision. The user's revision-2 direction rejects repro
 A single cool family: night-navy grounds, blue-grey text, one sky-blue accent, with gold and green held for status.
 
 ### Primary
-- **Sky Link** (`sky-link`): the only accent. Primary button and selected chip fills, the typed hero role, HUD prompt, active tab and tab indicator, card "Ver proyecto" link, Ficha bar label and P1 badge, timeline period and nodes, sea and wave strokes, mate gems and steam, focus outline, selection, header progress hairline, caret.
+- **Sky Link** (`sky-link`): the only accent. Primary button and selected chip fills, the typed hero role, HUD prompt, active tab and tab indicator, card "Ver proyecto" link, timeline period and nodes, sea and wave strokes, mate gems and steam, focus outline, selection, header progress hairline, caret.
 - **Sky Link Strong** (`sky-link-strong`): primary button hover and the bright core of the card glare.
 - **Sky Line** (`sky-line`): Sky at 50%, the colour of rules: the section rule that runs to the diamond, the hero role's hairline lead-in, the toast border.
 
@@ -290,7 +290,7 @@ Quiet, solid, small-radius.
 - **State:** selected (`aria-pressed`) is solid Sky with Night River ink; unselected hover lifts border to Hairline Hover and text to Moon. Filtering replays a 0.4s pop on the shown cards.
 
 ### Tags and Badges
-Tags: 4px, Raised Panel, Hairline, Mist 0.86rem, for tool lists. Cover badges: 4px, translucent ground, hairline, uppercase label with a status dot, bottom-left on the cover (cover art often carries its title at the top). The P1 badge: 4px, Sky fill, 600 weight.
+Tags: 4px, Raised Panel, Hairline, Mist 0.86rem, for tool lists. Cover badges: 4px, translucent ground, hairline, uppercase label with a status dot, bottom-left on the cover (cover art often carries its title at the top).
 
 ### Project Card (signature)
 A boxed card that behaves like a physical one.
@@ -302,7 +302,7 @@ A boxed card that behaves like a physical one.
 - **Placeholder art:** project-tinted panel, static wave field, title centred in 300.
 
 ### Player Card / Ficha (signature)
-"Ficha de jugador": a 10px Panel with the dealt-card shadow and the same tilt (6°, sink 10px) and glare. A top bar (hairline below) carries the uppercase Sky label, a status line with a pinging dot, and the P1 badge. The body pairs a 60px avatar (static wave field and initials when there is no photo) with name and place, divided by a vertical hairline from a four-column stats list of faint uppercase terms over Moon values. In the pinned end frame its stats are a 2×2 grid whose rows light in sequence.
+"Ficha de jugador": a 10px Panel with the dealt-card shadow and the same tilt (6°, sink 10px) and glare. A top bar (hairline below) carries only a status line with a pinging dot. The body pairs a 60px avatar (static wave field and initials when there is no photo) with name and place, divided by a vertical hairline from a four-column stats list of faint uppercase terms over Moon values. In the pinned end frame its stats are a 2×2 grid whose rows light in sequence.
 
 ### HUD Prompt
 "◆ Ver proyectos ◆": Sky text at 1.05rem, 0.04em, between two 8px diamonds, pulsing to 55% opacity every 1.8s like a game's "press start". Only in the pinned intro, bottom-left on the axis; on hover it stops pulsing and underlines.

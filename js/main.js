@@ -259,9 +259,7 @@
     const p = data.profile;
     byId('player-card').replaceChildren(
       h('div', { class: 'player-card__bar' },
-        h('span', { class: 'player-card__label' }, 'Ficha de jugador'),
-        p.status ? h('p', { class: 'status' }, h('span', { class: 'status__dot', 'aria-hidden': 'true' }), p.status) : null,
-        h('span', { class: 'player-card__badge' }, 'P1')),
+        p.status ? h('p', { class: 'status' }, h('span', { class: 'status__dot', 'aria-hidden': 'true' }), p.status) : null),
       h('div', { class: 'player-card__body' },
         h('div', { class: 'player-card__head' },
           photoOrInitials('avatar'),
