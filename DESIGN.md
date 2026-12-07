@@ -141,10 +141,11 @@ components:
     rounded: "{rounded.base}"
     padding: "16px 24px"
   social-button:
-    backgroundColor: "{colors.night-river}"
-    textColor: "{colors.muted-text}"
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.mist-text}"
     rounded: "{rounded.base}"
-    size: "42px"
+    height: "40px"
+    padding: "0 14px 0 12px"
   toast:
     backgroundColor: "{colors.panel-raised}"
     textColor: "{colors.moon-text}"
@@ -268,7 +269,7 @@ The scrolled header is translucent ground (`rgb(13 24 40 / 0.86)`) with a 12px b
 
 ## Shapes
 
-Gentle corners on a small scale: 4px for tags, badges, kbd and thumbs; 6px base for buttons, icon buttons, social squares, the brand mark, avatar and toast; 8px for the inset facts box; 10px for every panel (project cards, Ficha, modal, about photo); pills only for filter chips. Status dots and the play button are circles. The modal loses its corners full-screen under 720px.
+Gentle corners on a small scale: 4px for tags, badges, kbd and thumbs; 6px base for buttons, icon buttons, social buttons, the brand mark, avatar and toast; 8px for the inset facts box; 10px for every panel (project cards, Ficha, modal, about photo); pills only for filter chips. Status dots and the play button are circles. The modal loses its corners full-screen under 720px.
 
 The diamond is the one geometric motif, drawn from a single 8×8 SVG token in Sky: the right terminal of every section rule, the nav active marker (7px), skill and checklist bullets and HUD prompt flanks (8px). Timeline nodes are 13px outlined squares rotated 45°; the mate's gems are five small diamonds; the Konami confetti is rotated squares.
 
@@ -283,7 +284,7 @@ Quiet, solid, small-radius.
 - **Ghost:** Night River fill, Hairline border, Mist text; hover turns the border Sky and text Moon. Hidden when no CV is configured.
 - **Press:** every pressable scales to 0.97 (chips 0.96, icon squares 0.94–0.95) over 160ms ease-out. Hover styles are gated behind `(hover: hover) and (pointer: fine)`.
 - **Email button:** Panel fill, Hairline border, Moon text at clamp(1.02rem, 2.6vw, 1.35rem), Sky copy icon; copies the address and confirms with a toast.
-- **Social squares:** 42px, Night River fill, Hairline, Muted icon; hover to Sky icon and border.
+- **Social buttons:** 40px tall, icon plus name (LinkedIn, GitHub, itch.io, Discord, Email), Panel fill, Hairline Hover border, Mist text with a Sky icon and a 2px Deep drop shadow so they read as pressable; hover lifts 2px with a Sky border and Moon text, press sinks into the shadow. They wrap onto a second row on narrow screens.
 
 ### Chips
 - **Style:** pill, Hairline border, no fill, Muted text 0.94rem, 8px × 16px.

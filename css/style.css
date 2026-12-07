@@ -735,35 +735,53 @@ kbd {
 
 .socials {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   margin-top: 22px;
 }
 
+/* Botones con ícono y nombre, para que se lean como botones y no como decoración */
 .social {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px 0 12px;
+  border: 1px solid var(--line-hover);
   border-radius: var(--radius);
-  background: var(--bg);
-  color: var(--text-muted);
-  transition: color 0.2s ease, border-color 0.2s ease, transform 160ms var(--ease-out);
+  background: var(--panel);
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1;
+  box-shadow: 0 2px 0 var(--bg-deep);
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 160ms var(--ease-out),
+    box-shadow 160ms var(--ease-out);
 }
 
 .social:active {
-  transform: scale(0.94);
+  transform: translateY(2px);
+  box-shadow: 0 0 0 var(--bg-deep);
 }
 
 .social svg {
-  width: 19px;
-  height: 19px;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .social:hover {
-    color: var(--accent);
     border-color: var(--accent);
+    background: var(--panel-2);
+    color: var(--text-strong);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 0 var(--bg-deep);
   }
 }
 

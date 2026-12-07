@@ -7,13 +7,13 @@ const PORTFOLIO = {
     location: "Argentina",
     status: "Abierto a mi primera experiencia profesional",
     email: "francisco.peret99@gmail.com",
-    cv: "",
+    cv: "assets/cv/Francisco-Peret-CV.pdf",
     photo: "",
     links: {
       github: "https://github.com/franperet",
       itch: "https://franpe.itch.io/",
       discord: "https://discord.com/users/846846397257089046",
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/franciscoperet/"
     }
   },
 
@@ -407,7 +407,7 @@ const PORTFOLIO = {
       "Busco sumarme a un estudio donde pueda seguir creciendo en programación y game design."
     ],
     learning: ["Shaders", "Netcode", "Optimización"],
-    languages: ["Español · nativo", "Inglés · intermedio"],
+    languages: ["Español · nativo", "Inglés · avanzado"],
     hobbies: []
   }
 };

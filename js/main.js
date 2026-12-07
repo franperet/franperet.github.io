@@ -200,10 +200,10 @@
   function socialLinks() {
     const { links, email } = data.profile;
     return [
+      ['linkedin', 'LinkedIn', links.linkedin],
       ['github', 'GitHub', links.github],
       ['itch', 'itch.io', links.itch],
       ['discord', 'Discord', links.discord],
-      ['linkedin', 'LinkedIn', links.linkedin],
       ['mail', 'Email', email && `mailto:${email}`]
     ]
       .filter(([, , url]) => url)
@@ -212,10 +212,8 @@
           class: 'social',
           href: url,
           target: isExternal(url) ? '_blank' : null,
-          rel: isExternal(url) ? 'noopener' : null,
-          'aria-label': label,
-          title: label
-        }, icon(key))
+          rel: isExternal(url) ? 'noopener' : null
+        }, icon(key), h('span', { class: 'social__label' }, label))
       ));
   }
 
@@ -249,7 +247,7 @@
     const cv = byId('cv-btn');
     if (p.cv) {
       cv.href = p.cv;
-      cv.setAttribute('download', '');
+      cv.setAttribute('download', 'Francisco-Peret-CV.pdf');
     } else {
       cv.hidden = true;
     }
