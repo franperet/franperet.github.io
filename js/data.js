@@ -48,7 +48,10 @@ const PORTFOLIO = {
         "assets/img/wizards-of-ages/01.jpg",
         "assets/img/wizards-of-ages/02.jpg",
         "assets/img/wizards-of-ages/03.jpg",
-        "assets/img/wizards-of-ages/04.jpg"
+        "assets/img/wizards-of-ages/04.jpg",
+        "assets/img/wizards-of-ages/05.jpg",
+        "assets/img/wizards-of-ages/06.jpg",
+        "assets/img/wizards-of-ages/07.jpg"
       ],
       video: "assets/video/wizards-of-ages.mp4",
       videoPoster: "assets/video/wizards-of-ages.jpg",
