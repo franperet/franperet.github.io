@@ -2,7 +2,10 @@
   const data = PORTFOLIO;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const canTilt = finePointer && !reduceMotion;
+  // Dentro de la ventana del escritorio clásico (index.html la abre con ?ventana)
+  // no hay luz que siga al mouse ni tarjetas que se inclinen.
+  const inWindow = document.documentElement.classList.contains('in-window');
+  const canTilt = finePointer && !reduceMotion && !inWindow;
 
   const svg = (body, filled = false) =>
     `<svg viewBox="0 0 24 24" ${filled

@@ -16,7 +16,7 @@ Personal portfolio of Francisco Peret, a video game development student at UADE 
 A student who has shipped games in both Unity (C#) and Unreal (Blueprints), in 2D and 3D, multiplayer included, plus two games programmed by hand without an engine (C# and C++ with SDL). Every project is real, playable on itch.io, and documented with what he did.
 
 ## Operating Context
-Static site on GitHub Pages (franperet.github.io), no frameworks, no build step. All copy, projects and links live in `js/data.js`; `js/main.js` renders the page from it. Opens locally by double-clicking `index.html`. The site is Spanish (Rioplatense voseo).
+Static site on GitHub Pages (franperet.github.io), no frameworks, no build step. All copy, projects and links live in `js/data.js`; `js/main.js` renders the page from it. Since 2026-12 the home (`index.html`, with `css/escritorio.css` and `js/escritorio.js`) is an early-2000s style desktop whose one open window loads the one-page site (`portfolio.html?ventana`); `portfolio.html` also works on its own. Opens locally by double-clicking `index.html`. The site is Spanish (Rioplatense voseo).
 
 ## Capabilities and Constraints
 - Sections, in order: hero with player card, Proyectos (filters including "En desarrollo", one card grid where in-progress projects come first with a badge), Habilidades (tabs), Trayectoria (tabs), Sobre mí, Contacto, footer.
@@ -27,7 +27,7 @@ Static site on GitHub Pages (franperet.github.io), no frameworks, no build step.
 
 ## Brand Commitments
 - The visual identity follows his itch.io page (franpe.itch.io): deep night-navy ground, pale blue-grey text, sky-blue links, the Outfit typeface, thin flowing wave lines and a line-drawn mate gourd. Confirmed by the user as the portfolio's signature.
-- Dark only, like the itch page; no light theme.
+- The site itself stays dark only, like the itch page; no light theme. The desktop frame around it is bright (blue sky, green hill, glossy blue window chrome) by the user's choice, and is drawn originally: no vendor logos, wallpaper photos or product names.
 - Handle "franPe" is his itch.io identity.
 
 ## Evidence on Hand

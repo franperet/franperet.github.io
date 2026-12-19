@@ -2,29 +2,25 @@
 version: 1
 slug: "index-html"
 primary_target: "index.html"
-related_targets: ["css/style.css","js/main.js"]
+related_targets: ["css/escritorio.css","js/escritorio.js","assets/fondo-escritorio.svg"]
 ---
 
-# Portfolio home (index.html)
+# Portfolio home: classic desktop (index.html)
 
-Scope: the single-page portfolio. Mode: Experience (the games lead), with a Persuade duty: a studio recruiter must get name, role and contact in the first viewport.
+Scope: the portfolio home. The whole frame is an early-2000s desktop and the one-page site (portfolio.html, loaded as portfolio.html?ventana; its own brief is portfolio-html) is already open inside a window the moment the page loads. Mode: Experience with a Persuade duty: the recruiter lands on the site itself, scrolling, with name, role, CV and contact in the first viewport; the desktop frame adds personality and shortcuts but never hides content behind files. portfolio.html keeps working on its own; ?ventana only turns off the mouse light and card tilt and swaps in the classic scrollbar (mouse devices only). Adopted as index.html on 2026-12-19; the user asked that the window be open on arrival, with nothing in front of it.
 
-Audience and job: studio recruiters skimming for a junior; they open a project, watch it, and write. Constraints: keep every piece of content and the section order (hero + ficha, Proyectos with in-progress games in the same grid and an "En desarrollo" filter, Habilidades, Trayectoria, Sobre mí, Contacto). Dark only. Static HTML/CSS/JS, content from js/data.js.
-
-Revision 2 (user feedback): the itch.io materials stay, but the composition must not look like the itch page. Restore the mouse-following light and the 3D tilt/sink on info cards. The intro must be a real scroll-driven sequence and feel professional.
+User direction (after rejecting a console/PS3 style and a modern dark desktop where content lived in separate windows): "estilo windows antiguo", like the user's reference screenshot of a 2001-era desktop (blue glossy title bars, green start button, blue taskbar, sky-and-hill wallpaper, icons on the left, cascading start menu). Nothing should require opening files or folders to read: one application is already open and you scroll through everything as before, with the old format inside. No mouse light.
 
 ## Direction contract
 
-THESIS: The itch.io materials (night navy, wave lines, line-drawn mate, diamonds) carry a game-boot sequence: a title screen that the camera tilts down into a night sea, where the player card is dealt. It refuses both the itch banner layout and the centred-hero template.
+THESIS: Francisco's portfolio is a program already running on his old desktop: the site you scroll is the open window, and the desktop around it (icons, start menu, taskbar, tray balloon) is a set of shortcuts into that same page. It refuses hiding information behind files, and refuses copying any vendor's artwork (no OS logo, no stock wallpaper photo, no real product names).
 
-OWN-WORLD: Ground #0D1828, panels #13203A/#182333, hairlines #263B5B, text #C5D3E6, accent #7FB4F2, gold only for "en desarrollo". Outfit throughout, thin 200 for display. 4–10px corners and pill chips, 1px hairlines, diamond ornament. Boxed panels tilt and sink under the cursor with a soft glare. A light follows the mouse over the wave fields (drawn in the hero canvas, a screen-blend layer in Contacto).
+OWN-WORLD: An original wallpaper (assets/fondo-escritorio.svg): saturated blue sky, puffy cumulus, a green rolling hill whose grass carries the identity's wave lines (two summed sines, period 1440). Window chrome in the glossy blue of the era: 30px title bar with sheen, white-bordered 21px controls (red close), 4px blue frame, beige #ece9d8 menu and status bars, inactive windows fade to pale blue. Green rounded start button with the FP mark (navy #0d1828 + sky #7fb4f2, the bridge to the site), blue taskbar, lighter tray with a green availability dot and clock. Tahoma for UI, Trebuchet MS bold for titles and the italic "inicio". Colourful hand-drawn 48px icons (folder with a cover peeking, red toolbox, mortarboard with gold tassel, PDF page, envelope, glossy brand tiles, recycle bin). Selection colour #316ac5. Inside the window, the dark navy site stays exactly as it is.
 
-STORY: The visitor reads the name and role like a game title and scrolls. The sea tilts into perspective and the Ficha de jugador rises over it. Then they open projects, skim skills and path, read about him, and copy the email beside the mate.
+STORY: The window is already open at first paint, showing the hero (no splash; the one-second "bienvenido" screen plays only after "Reiniciar"); a tray balloon says he is available with his email. Desktop icons and the start menu jump the window to a section; "Todos los juegos" cascades the 12 projects and opens any of them in the site's own modal. Menus (Archivo, Ver, Ir a, Favoritos, Ayuda) download the CV, toggle maximise/status bar, jump to sections, open profiles, explain the Konami code. The status bar names the section in view. Minimise, maximise, drag, resize from the grip, close (balloon explains how to reopen). "Apagar" greys the screen into a shut-down dialog; off shows a thank-you with his email and a power-on button.
 
-FIRST VIEWPORT: Full-bleed wave sea lit by the cursor. One text block centred on the screen, left-aligned inside: staggered title "Hola, soy" / "Francisco" / indented "Peret", the typed role on its own row below behind a hairline, then lead, "Ver proyectos" and socials. A small line-drawn mate floats in the bottom-right corner as a companion, not the protagonist. A scroll cue sits bottom-left on the block edge.
+FIRST VIEWPORT: Wallpaper full-bleed; icon column at the left (Sobre mí with his photo, Mis juegos, Habilidades, Trayectoria, CV.pdf, Contacto, itch.io, GitHub, LinkedIn), recycle bin bottom-right; the portfolio window to the right of the icons (max 1240px, maximised under 1100px wide) showing the site's hero; taskbar with start button, the window's task button, tray and clock. Phones: the window fills the screen above a 40px taskbar; minimising reveals a 4-column icon grid.
 
-FORM: Pinned by the user (the itch.io world); no concept roll was run. Seed key: none (pinned direction).
-
-SIGNATURE MOTION: A pinned intro (desktop) scrubbed by scroll. The wave plane rotates into perspective, the title lifts and hands off, the mate stays in its corner, and the Ficha is dealt up on the text block's left edge while its stats light in sequence; a "◆ Ver proyectos ◆" HUD prompt holds the bottom-left so an action is always visible. Elsewhere: left-aligned headings whose text slides up from a mask while a rule scrubs out to a diamond. Project cards are dealt in and tilt/sink on hover. Cover images parallax. Contacto's waves rise and a second mate draws itself.
+FORM: Pinned by the user (classic desktop with the site open inside), no concept roll. Seed key: none (pinned direction).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

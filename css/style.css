@@ -2471,3 +2471,85 @@ kbd {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =========================================================
+   Dentro de la ventana del escritorio clásico (index.html la abre con ?ventana):
+   la barra de desplazamiento pasa a ser la de la ventana, como en el sistema de antes.
+   ========================================================= */
+
+/* Solo con mouse: en pantallas táctiles queda la barra fina del teléfono. */
+@media (hover: hover) and (pointer: fine) {
+  html.in-window {
+    scrollbar-color: auto;
+    scrollbar-gutter: auto;
+  }
+
+  html.in-window::-webkit-scrollbar {
+    width: 17px;
+    background: #f4f3ee;
+  }
+
+  html.in-window::-webkit-scrollbar-track {
+    background: linear-gradient(90deg, #ebeae2, #fbfbf8 45%, #f1f0ea);
+  }
+
+  html.in-window::-webkit-scrollbar-thumb,
+  html.in-window::-webkit-scrollbar-button:single-button {
+    border: 1px solid #9fb6ee;
+    border-radius: 3px;
+    box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #dbe5fd;
+  }
+
+  html.in-window::-webkit-scrollbar-thumb {
+    min-height: 40px;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M0 .5h7M0 2.5h7M0 4.5h7M0 6.5h7' stroke='%23eef3fe'/%3E%3Cpath d='M1 1.5h7M1 3.5h7M1 5.5h7M1 7.5h7' stroke='%238da8e6'/%3E%3C/svg%3E") center / 8px 8px no-repeat,
+      linear-gradient(90deg, #cbd9fb, #c0d2fa 50%, #b1c7f6);
+  }
+
+  html.in-window::-webkit-scrollbar-thumb:hover {
+    background-color: #d9e5fd;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M0 .5h7M0 2.5h7M0 4.5h7M0 6.5h7' stroke='%23f4f7ff'/%3E%3Cpath d='M1 1.5h7M1 3.5h7M1 5.5h7M1 7.5h7' stroke='%23819fe4'/%3E%3C/svg%3E"),
+      linear-gradient(90deg, #dae6fd, #cfdcfc 50%, #c1d3f9);
+  }
+
+  html.in-window::-webkit-scrollbar-button:single-button {
+    display: block;
+    height: 17px;
+  }
+
+  html.in-window::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath d='M1 6.2 4.5 2.7 8 6.2' fill='none' stroke='%234d6185' stroke-width='2'/%3E%3C/svg%3E") center / 9px 9px no-repeat,
+      linear-gradient(90deg, #cbd9fb, #c0d2fa 50%, #b1c7f6);
+  }
+
+  html.in-window::-webkit-scrollbar-button:single-button:vertical:increment {
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath d='M1 2.8 4.5 6.3 8 2.8' fill='none' stroke='%234d6185' stroke-width='2'/%3E%3C/svg%3E") center / 9px 9px no-repeat,
+      linear-gradient(90deg, #cbd9fb, #c0d2fa 50%, #b1c7f6);
+  }
+
+  html.in-window::-webkit-scrollbar-button:single-button:active {
+    background-color: #a9c0f3;
+  }
+}
+
+/* En ventanas angostas (celular, tablet o ventana achicada) el mate de la esquina
+   inferior caía sobre los botones de links, porque la ventana es más baja que la
+   pantalla. Adentro de la ventana va arriba, al lado del nombre. */
+@media (max-width: 899px) {
+  html.in-window .intro__mate {
+    top: calc(var(--header-h) + 28px);
+    bottom: auto;
+    right: 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  html.in-window .intro__mate {
+    right: 14px;
+    width: 64px;
+  }
+}

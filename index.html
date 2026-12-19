@@ -2,167 +2,78 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Francisco Peret · Game Developer</title>
   <meta name="description" content="Portfolio de Francisco Peret: videojuegos 2D, 3D y multijugador hechos con Unity y Unreal.">
-  <meta name="theme-color" content="#0d1828">
+  <meta name="theme-color" content="#0a5ad6">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200..700&display=swap">
-  <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/escritorio.css">
+  <noscript><meta http-equiv="refresh" content="0; url=portfolio.html"></noscript>
 </head>
 <body>
-  <a class="skip" href="#proyectos">Saltar al contenido</a>
+  <h1 class="sr-only">Francisco Peret · Game Developer</h1>
 
-  <header class="header" id="header">
-    <div class="container header__inner">
-      <a class="brand" href="#inicio" aria-label="Volver al inicio">
-        <span class="brand__mark" id="brand-mark"></span>
-        <span class="brand__name" id="brand-name"></span>
-      </a>
-      <nav class="nav" id="nav" aria-label="Secciones">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#trayectoria">Trayectoria</a>
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
-      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span>
-      </button>
+  <!-- Pantalla de bienvenida (al reiniciar desde "Apagar") -->
+  <div class="welcome" id="welcome" hidden aria-hidden="true">
+    <div class="welcome__band"></div>
+    <div class="welcome__mid">
+      <p class="welcome__word">bienvenido</p>
+      <span class="welcome__divider"></span>
+      <div class="welcome__user" id="welcome-user"></div>
     </div>
-    <span class="header__progress" aria-hidden="true"></span>
-  </header>
+    <div class="welcome__band welcome__band--bottom"></div>
+  </div>
 
-  <main>
-    <section class="intro" id="inicio">
-      <div class="intro__stage">
-        <div class="intro__sea" aria-hidden="true">
-          <canvas class="sea" id="hero-sea"></canvas>
+  <main class="desktop" id="desktop">
+    <ul class="icons" id="icons" aria-label="Escritorio"></ul>
+    <div class="trash-spot" id="trash-spot"></div>
+    <div class="selection" id="selection" hidden></div>
+
+    <!-- La web de siempre, abierta en una ventana -->
+    <section class="win win--main is-gone" id="win" aria-labelledby="win-title">
+      <header class="win__bar" id="win-bar">
+        <span class="win__icon" id="win-icon"></span>
+        <h2 class="win__title" id="win-title">Francisco Peret — Portfolio</h2>
+        <div class="win__controls">
+          <button class="win__btn" id="btn-min" type="button" aria-label="Minimizar"></button>
+          <button class="win__btn win__btn--max" id="btn-max" type="button" aria-label="Maximizar"></button>
+          <button class="win__btn win__btn--close" id="btn-close" type="button" aria-label="Cerrar"></button>
         </div>
-
-        <div class="container intro__grid">
-          <div class="intro__copy">
-            <h1 class="intro__title" id="hero-title"></h1>
-            <p class="hero__role" id="hero-role-wrap"><span id="hero-role" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span></p>
-          </div>
-
-          <div class="intro__extras">
-            <p class="hero__lead rise" id="hero-lead" style="--i: 0"></p>
-            <div class="hero__cta rise" style="--i: 1">
-              <a class="btn btn--primary" href="#proyectos">
-                Ver proyectos
-                <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></span>
-              </a>
-              <a class="btn btn--ghost" id="cv-btn">
-                <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></span>
-                Descargar CV
-              </a>
-            </div>
-            <ul class="socials rise" id="hero-socials" style="--i: 2"></ul>
-          </div>
-
-          <div class="intro__mate" aria-hidden="true">
-            <div class="mate-float" data-mate="hero"></div>
-          </div>
-        </div>
-
-        <div class="intro__deal">
-          <aside class="player-card reveal" id="player-card" aria-label="Ficha de presentación"></aside>
-        </div>
-        <a class="intro__start" href="#proyectos"><span>Ver proyectos</span></a>
-
-        <a class="intro__cue" href="#proyectos" aria-label="Bajar a proyectos">
-          <span>Bajá</span>
-          <span class="intro__cue-line" aria-hidden="true"></span>
-        </a>
+      </header>
+      <nav class="menubar" id="menubar" aria-label="Menú de la ventana"></nav>
+      <div class="win__view">
+        <iframe class="win__frame" id="frame" title="Portfolio de Francisco Peret"></iframe>
       </div>
-    </section>
-
-    <section class="section" id="proyectos">
-      <div class="container">
-        <header class="section__head">
-          <h2 class="heading reveal"><span class="heading__text">Proyectos destacados</span></h2>
-          <span class="rule" aria-hidden="true"></span>
-          <p class="section__sub reveal" style="--i: 1">Hacé clic en cualquiera para ver qué hice, con qué herramientas y dónde jugarlo.</p>
-        </header>
-        <div class="filters reveal" id="filters" role="group" aria-label="Filtrar proyectos" style="--i: 2"></div>
-        <div class="cards" id="cards"></div>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="habilidades">
-      <div class="container">
-        <header class="section__head">
-          <h2 class="heading reveal"><span class="heading__text">Con qué trabajo</span></h2>
-          <span class="rule" aria-hidden="true"></span>
-        </header>
-        <div class="tabs reveal" id="skills-tabs" style="--i: 1"></div>
-      </div>
-    </section>
-
-    <section class="section" id="trayectoria">
-      <div class="container">
-        <header class="section__head">
-          <h2 class="heading reveal"><span class="heading__text" id="path-title">Formación y experiencia</span></h2>
-          <span class="rule" aria-hidden="true"></span>
-        </header>
-        <div class="tabs reveal" id="path-tabs" style="--i: 1"></div>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="sobre-mi">
-      <div class="container">
-        <header class="section__head">
-          <h2 class="heading reveal"><span class="heading__text">Un poco de mí</span></h2>
-          <span class="rule" aria-hidden="true"></span>
-        </header>
-        <div class="about" id="about"></div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contacto">
-      <div class="waves waves--contact" id="contact-waves" aria-hidden="true"></div>
-      <div class="light" aria-hidden="true"></div>
-      <div class="container contact">
-        <div class="contact__main">
-          <h2 class="heading contact__title reveal"><span class="heading__text">¿Hablamos?</span></h2>
-          <p class="reveal" style="--i: 1">Si tenés una vacante, un proyecto o querés charlar de juegos, escribime.</p>
-          <div class="reveal" style="--i: 2">
-            <button class="email-btn" id="email-btn" type="button" aria-describedby="email-hint">
-              <span class="email-btn__text" id="email-text"></span>
-              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></span>
-            </button>
-          </div>
-          <p class="contact__hint reveal" id="email-hint" style="--i: 3">Clic para copiar · <a id="mailto-link">o abrí tu correo</a></p>
-          <ul class="socials reveal" id="contact-socials" style="--i: 4"></ul>
-        </div>
-        <div class="contact__mate reveal" aria-hidden="true" data-mate="contact" style="--i: 2"></div>
-      </div>
+      <footer class="statusbar">
+        <span class="statusbar__cell statusbar__cell--main" id="status-main">Cargando…</span>
+        <span class="statusbar__cell" id="status-side"></span>
+        <span class="grip" id="grip" aria-hidden="true"></span>
+      </footer>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p id="footer-copy"></p>
-      <p>Hecho con HTML, CSS y JavaScript · <kbd title="Probalo con el teclado">↑↑↓↓←→←→BA</kbd></p>
-    </div>
-  </footer>
-
-  <dialog class="modal" id="modal" aria-labelledby="modal-title">
-    <div class="modal__bar">
-      <button class="modal__close" id="modal-close" type="button" aria-label="Cerrar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  <nav class="taskbar" aria-label="Barra de tareas">
+    <button class="start" id="start-btn" type="button" aria-expanded="false" aria-controls="start-menu">
+      <span class="start__mark" id="start-mark"></span>
+      <span class="start__label">inicio</span>
+    </button>
+    <div class="taskbar__apps">
+      <button class="task" id="task" type="button" hidden>
+        <span class="task__icon" id="task-icon"></span>
+        <span class="task__label">Francisco Peret — Portfolio</span>
       </button>
     </div>
-    <div class="modal__content" id="modal-content"></div>
-  </dialog>
+    <div class="tray" id="tray"></div>
+  </nav>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="start-menu" id="start-menu" hidden></div>
+  <div class="balloon" id="balloon" role="status" hidden></div>
+
+  <noscript>
+    <p class="noscript">Este escritorio necesita JavaScript. <a href="portfolio.html">Ver el portfolio</a>.</p>
+  </noscript>
 
   <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/escritorio.js"></script>
 </body>
 </html>
