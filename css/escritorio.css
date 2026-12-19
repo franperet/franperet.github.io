@@ -141,92 +141,6 @@ p {
   user-select: none;
 }
 
-.icons {
-  position: absolute;
-  top: 8px;
-  left: 4px;
-  bottom: 8px;
-  display: grid;
-  grid-auto-flow: column;
-  grid-template-rows: repeat(auto-fill, 76px);
-  gap: 2px 4px;
-  align-content: start;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.dicon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 3px;
-  width: 84px;
-  padding: 3px 2px;
-  border: 0;
-  background: none;
-  color: #fff;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.dicon .ico {
-  width: 40px;
-  height: 40px;
-  filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.35));
-}
-
-.dicon__label {
-  padding: 1px 3px;
-  font-size: 12px;
-  line-height: 1.2;
-  text-shadow: 1px 1px 1px #000, 0 0 3px rgb(0 0 0 / 0.55);
-}
-
-/* Seleccionado: el ícono se tiñe de azul y el nombre toma el color de selección */
-.dicon.is-selected .ico,
-.dicon:focus-visible .ico {
-  filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.35)) brightness(0.78) sepia(0.7) hue-rotate(178deg) saturate(2.6);
-}
-
-.dicon.is-selected .dicon__label,
-.dicon:focus-visible .dicon__label {
-  background: var(--select);
-  text-shadow: none;
-}
-
-.dicon:focus-visible {
-  outline: none;
-}
-
-.dicon:focus-visible .dicon__label {
-  outline: 1px dotted #fff;
-  outline-offset: 0;
-}
-
-/* Un clic abre: como en el modo "un solo clic", el nombre se subraya al pasar */
-@media (hover: hover) and (pointer: fine) {
-  .dicon:hover .dicon__label {
-    text-decoration: underline;
-  }
-}
-
-.trash-spot {
-  position: absolute;
-  right: 6px;
-  bottom: 6px;
-}
-
-.selection {
-  position: absolute;
-  z-index: 2;
-  border: 1px solid #316ac5;
-  background: rgb(49 106 197 / 0.28);
-  pointer-events: none;
-}
-
 /* ---------- Ventanas ---------- */
 
 .win {
@@ -240,13 +154,17 @@ p {
 
 .win--main {
   position: absolute;
+  inset: 0;
   z-index: 5;
   min-width: 0;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
-.win--main.is-gone {
-  visibility: hidden;
-  pointer-events: none;
+.win--main .win__bar {
+  margin: 0;
+  border-radius: 0;
 }
 
 .win.is-inactive {
@@ -491,36 +409,6 @@ p {
   border: 1px solid #1b7a33;
   border-radius: 50%;
   background: linear-gradient(180deg, #a8f0b8, #3cc45c 55%, #23963e);
-}
-
-.grip {
-  flex: none;
-  align-self: flex-end;
-  width: 14px;
-  height: 14px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cg fill='%23fff'%3E%3Crect x='11' y='3' width='2' height='2'/%3E%3Crect x='7' y='7' width='2' height='2'/%3E%3Crect x='11' y='7' width='2' height='2'/%3E%3Crect x='3' y='11' width='2' height='2'/%3E%3Crect x='7' y='11' width='2' height='2'/%3E%3Crect x='11' y='11' width='2' height='2'/%3E%3C/g%3E%3Cg fill='%23a5a28f'%3E%3Crect x='10' y='2' width='2' height='2'/%3E%3Crect x='6' y='6' width='2' height='2'/%3E%3Crect x='10' y='6' width='2' height='2'/%3E%3Crect x='2' y='10' width='2' height='2'/%3E%3Crect x='6' y='10' width='2' height='2'/%3E%3Crect x='10' y='10' width='2' height='2'/%3E%3C/g%3E%3C/svg%3E") no-repeat;
-  cursor: nwse-resize;
-  touch-action: none;
-}
-
-/* Maximizada: ocupa todo el escritorio */
-.win--main.is-max {
-  left: 0 !important;
-  top: 0 !important;
-  width: 100% !important;
-  height: 100% !important;
-  padding: 0;
-  border-radius: 0;
-  box-shadow: none;
-}
-
-.win--main.is-max .win__bar {
-  margin: 0;
-  border-radius: 0;
-}
-
-.win--main.is-max .grip {
-  visibility: hidden;
 }
 
 /* ---------- Barra de tareas ---------- */
@@ -1308,28 +1196,16 @@ p {
   text-align: center;
 }
 
-/* ---------- Celular: la ventana ocupa toda la pantalla ---------- */
+/* ---------- Celular: botones más grandes, sin barra de menús ni de estado ---------- */
 
 @media (max-width: 759px), (max-height: 499px) {
   :root {
     --taskbar: calc(40px + env(safe-area-inset-bottom));
   }
 
-  .win--main {
-    left: 0 !important;
-    top: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    padding: 0;
-    border-radius: 0;
-    box-shadow: none;
-  }
-
   .win--main .win__bar {
     height: calc(38px + env(safe-area-inset-top));
-    margin: 0;
     padding-top: env(safe-area-inset-top);
-    border-radius: 0;
   }
 
   .win--main .win__btn {
@@ -1341,22 +1217,6 @@ p {
   .win--main .menubar,
   .win--main .statusbar {
     display: none;
-  }
-
-  .icons {
-    right: 4px;
-    bottom: auto;
-    grid-auto-flow: row;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: none;
-    gap: 10px 0;
-    justify-items: center;
-    padding-top: env(safe-area-inset-top);
-  }
-
-  .dicon .ico {
-    width: 46px;
-    height: 46px;
   }
 
   .start {

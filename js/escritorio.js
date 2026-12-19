@@ -1,16 +1,13 @@
-// Escritorio clásico (index.html): el marco es un escritorio de los de antes y la web
-// de siempre (portfolio.html) ya está abierta en una ventana, lista para recorrer
-// bajando. Lee js/data.js.
+// Escritorio clásico (index.html): la web de siempre (portfolio.html) ya está abierta
+// en una ventana de las de antes que ocupa toda la pantalla, con su barra de menús,
+// su barra de estado y la barra de tareas con inicio. Lee js/data.js.
 (() => {
   const data = PORTFOLIO;
   const profile = data.profile;
   const links = profile.links || {};
   const photo = profile.photo || data.about.photo;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const phoneQuery = matchMedia('(max-width: 759px), (max-height: 499px)');
-  const isPhone = () => phoneQuery.matches;
   const byId = id => document.getElementById(id);
-  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 
   const SECTIONS = [
     { id: 'inicio', label: 'Inicio', art: 'home' },
@@ -120,13 +117,6 @@
         '<rect x="20" y="28" width="8" height="13" fill="#3b6fd0" stroke="#24478f"/>' +
         '<rect x="12.5" y="26" width="5" height="5" fill="#a8d0f5" stroke="#6b84a8"/><rect x="30.5" y="26" width="5" height="5" fill="#a8d0f5" stroke="#6b84a8"/>');
     },
-    trash() {
-      const [b, bd] = grad([[0, '#eef3f8'], [0.5, '#cfdbe7'], [1, '#a5b9cd']], false);
-      return svg48(bd,
-        `<path d="M11 14h26l-2.6 27.2a2.5 2.5 0 0 1-2.5 2.3H16.1a2.5 2.5 0 0 1-2.5-2.3z" fill="url(#${b})" stroke="#5f738a"/>` +
-        '<path d="M18.5 19l1 20M24 19v20M29.5 19l-1 20" stroke="#8399b0" stroke-width="1.4"/>' +
-        '<rect x="8" y="9" width="32" height="6" rx="2" fill="#e4ecf4" stroke="#5f738a"/>');
-    },
     info() {
       const [g, gd] = grad([[0, '#79aef7'], [1, '#1a4fc4']]);
       return svg48(gd,
@@ -180,7 +170,6 @@
   }
 
   const CONTROL = {
-    min: '<svg viewBox="0 0 13 13" aria-hidden="true"><path d="M3 10h5" stroke="#fff" stroke-width="2.6"/></svg>',
     max: '<svg viewBox="0 0 13 13" aria-hidden="true"><rect x="2.2" y="2.2" width="8.6" height="8.6" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M2.2 3.2h8.6" stroke="#fff" stroke-width="2.4"/></svg>',
     restore: '<svg viewBox="0 0 13 13" aria-hidden="true"><rect x="1.7" y="4.7" width="6.6" height="6.6" fill="none" stroke="#fff" stroke-width="1.3"/><path d="M1.7 5.5h6.6" stroke="#fff" stroke-width="2"/><path d="M4.7 4.4V1.7h6.6v6.6H8.6" fill="none" stroke="#fff" stroke-width="1.3"/><path d="M4.7 2.5h6.6" stroke="#fff" stroke-width="2"/></svg>',
     close: '<svg viewBox="0 0 13 13" aria-hidden="true"><path d="M3 3l7 7M10 3l-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -216,103 +205,27 @@
   const win = byId('win');
   const frame = byId('frame');
   const task = byId('task');
-  const btnMax = byId('btn-max');
-  const state = { mode: 'closed', max: false, moved: false, box: null, statusBar: true };
-  const deskHeight = () => byId('desktop').getBoundingClientRect().height;
+  const state = { statusBar: true };
 
   byId('win-icon').append(art('fp'));
   byId('task-icon').append(art('fp'));
   byId('start-mark').append(art('fp'));
-  byId('btn-min').innerHTML = CONTROL.min;
   byId('btn-close').innerHTML = CONTROL.close;
-
-  function defaultBox() {
-    const W = innerWidth;
-    const H = deskHeight();
-    const left = 100;
-    // Margen a la derecha para que la papelera quede a la vista
-    const w = Math.min(W - left - 96, 1240);
-    return { x: Math.max(left, Math.round((W - w) / 2)), y: 12, w, h: H - 12 - 16 };
-  }
-
-  function applyBox() {
-    const { x, y, w, h: hgt } = state.box;
-    Object.assign(win.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${hgt}px` });
-  }
-
-  function setMax(on) {
-    state.max = on;
-    win.classList.toggle('is-max', on);
-    btnMax.innerHTML = on ? CONTROL.restore : CONTROL.max;
-    btnMax.setAttribute('aria-label', on ? 'Restaurar' : 'Maximizar');
-  }
+  // La ventana es toda la pantalla: no se minimiza ni se achica, así que el botón de
+  // tamaño queda deshabilitado (como en las ventanas fijas de la época) y la X ofrece
+  // apagar el equipo en vez de dejar un escritorio vacío.
+  byId('btn-max').innerHTML = CONTROL.restore;
 
   function setActive(on) {
     win.classList.toggle('is-inactive', !on);
-    task.classList.toggle('is-active', on && state.mode === 'normal');
+    task.classList.toggle('is-active', on);
   }
 
-  // Se oculta con visibility y no con display: así la web de adentro conserva su tamaño
-  // y la posición donde la dejaste al minimizar o cerrar.
-  function show({ from = 'scale' } = {}) {
-    const was = state.mode;
-    state.mode = 'normal';
-    win.classList.remove('is-gone');
-    task.hidden = false;
-    setActive(true);
-    if (reduceMotion || was === 'normal' || from === 'none') return;
-    if (from === 'task') {
-      win.animate([{ transform: toTask(), opacity: 0.2 }, { transform: 'none', opacity: 1 }], { duration: 240, easing: 'cubic-bezier(.2,.8,.3,1)' });
-    } else {
-      win.animate([{ opacity: 0, transform: 'scale(.97)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.8,.3,1)' });
-    }
-  }
-
-  function toTask() {
-    const r = win.getBoundingClientRect();
-    const t = task.getBoundingClientRect();
-    return `translate(${t.left + t.width / 2 - (r.left + r.width / 2)}px, ${t.top + t.height / 2 - (r.top + r.height / 2)}px) scale(${clamp(t.width / r.width, 0.05, 1)}, ${clamp(t.height / r.height, 0.03, 1)})`;
-  }
-
-  function minimize() {
-    if (state.mode !== 'normal') return;
-    state.mode = 'min';
-    closeMenus();
-    task.classList.remove('is-active');
-    const done = () => { if (state.mode === 'min') win.classList.add('is-gone'); };
-    if (reduceMotion) return done();
-    win.animate([{ transform: 'none', opacity: 1 }, { transform: toTask(), opacity: 0.2 }], { duration: 240, easing: 'cubic-bezier(.4,0,.7,1)' }).onfinish = done;
-  }
-
-  function closeWin() {
-    if (state.mode === 'closed') return;
-    state.mode = 'closed';
-    closeMenus();
-    const done = () => {
-      if (state.mode !== 'closed') return;
-      win.classList.add('is-gone');
-      task.hidden = true;
-      balloon('El portfolio quedó cerrado', 'Para volver a abrirlo, hacé clic en cualquier ícono del escritorio o en inicio.');
-    };
-    if (reduceMotion) return done();
-    win.animate([{ opacity: 1 }, { opacity: 0, transform: 'scale(.98)' }], { duration: 140, easing: 'ease-in' }).onfinish = done;
-  }
-
-  function reopen() {
-    if (state.mode === 'min') show({ from: 'task' });
-    else if (state.mode === 'closed') show();
-    else setActive(true);
-  }
-
-  byId('btn-min').addEventListener('click', minimize);
-  byId('btn-close').addEventListener('click', closeWin);
-  btnMax.addEventListener('click', () => { if (!isPhone()) setMax(!state.max); });
+  byId('btn-close').addEventListener('click', () => askShutdown());
+  // El botón de la barra de tareas solo devuelve el foco a la ventana
   task.addEventListener('click', () => {
-    if (state.mode === 'min') show({ from: 'task' });
-    else if (win.classList.contains('is-inactive')) {
-      setActive(true);
-      frame.contentWindow?.focus();
-    } else minimize();
+    setActive(true);
+    frame.contentWindow?.focus();
   });
 
   // La ventana se activa al tocarla o al hacer clic adentro de la web
@@ -324,69 +237,6 @@
       closeMenus();
     }
   }));
-
-  // Arrastrar desde la barra de título; doble clic para maximizar
-  const bar = byId('win-bar');
-  bar.addEventListener('dblclick', e => {
-    if (!e.target.closest('button') && !isPhone()) setMax(!state.max);
-  });
-  bar.addEventListener('pointerdown', e => {
-    if (e.button !== 0 || e.target.closest('button') || state.max || isPhone()) return;
-    const s = { x: e.clientX, y: e.clientY, left: state.box.x, top: state.box.y };
-    bar.setPointerCapture(e.pointerId);
-    win.classList.add('is-dragging');
-    const move = ev => {
-      state.box.x = Math.round(clamp(s.left + ev.clientX - s.x, 90 - state.box.w, innerWidth - 90));
-      state.box.y = Math.round(clamp(s.top + ev.clientY - s.y, 0, deskHeight() - 30));
-      state.moved = true;
-      applyBox();
-    };
-    const up = () => {
-      win.classList.remove('is-dragging');
-      bar.removeEventListener('pointermove', move);
-      bar.removeEventListener('pointerup', up);
-      bar.removeEventListener('pointercancel', up);
-    };
-    bar.addEventListener('pointermove', move);
-    bar.addEventListener('pointerup', up);
-    bar.addEventListener('pointercancel', up);
-  });
-
-  // Cambiar el tamaño desde la esquina de la barra de estado
-  const grip = byId('grip');
-  grip.addEventListener('pointerdown', e => {
-    if (e.button !== 0 || state.max || isPhone()) return;
-    e.preventDefault();
-    const s = { x: e.clientX, y: e.clientY, w: state.box.w, h: state.box.h };
-    grip.setPointerCapture(e.pointerId);
-    win.classList.add('is-resizing');
-    const move = ev => {
-      state.box.w = Math.round(clamp(s.w + ev.clientX - s.x, 480, innerWidth - state.box.x));
-      state.box.h = Math.round(clamp(s.h + ev.clientY - s.y, 320, deskHeight() - state.box.y));
-      state.moved = true;
-      applyBox();
-    };
-    const up = () => {
-      win.classList.remove('is-resizing');
-      grip.removeEventListener('pointermove', move);
-      grip.removeEventListener('pointerup', up);
-      grip.removeEventListener('pointercancel', up);
-    };
-    grip.addEventListener('pointermove', move);
-    grip.addEventListener('pointerup', up);
-    grip.addEventListener('pointercancel', up);
-  });
-
-  addEventListener('resize', () => {
-    if (!state.moved) state.box = defaultBox();
-    else {
-      state.box.w = Math.min(state.box.w, innerWidth - 8);
-      state.box.h = Math.min(state.box.h, deskHeight() - 4);
-      state.box.x = clamp(state.box.x, 0, innerWidth - 90);
-      state.box.y = clamp(state.box.y, 0, deskHeight() - 30);
-    }
-    applyBox();
-  });
 
   // ---------- Hablar con la web de adentro ----------
 
@@ -401,7 +251,7 @@
   function goTo(id) {
     closeStart();
     closeMenus();
-    reopen();
+    setActive(true);
     if (frameBlocked) {
       frame.src = `${PAGE}#${id}`;
       return;
@@ -417,7 +267,7 @@
 
   function openProject(index) {
     closeStart();
-    reopen();
+    setActive(true);
     if (frameBlocked) return goTo('proyectos');
     withFrame((doc, w) => {
       doc.querySelector(`.card[data-index="${index}"] .card__open`)?.click();
@@ -489,14 +339,12 @@
         '-',
         profile.email && { label: 'Escribir un email', art: 'mail', action: () => { location.href = `mailto:${profile.email}`; } },
         '-',
-        { label: 'Minimizar', action: minimize },
-        { label: 'Cerrar', action: closeWin }
+        { label: 'Apagar el equipo…', art: 'power', action: askShutdown }
       ]
     },
     {
       label: 'Ver',
       items: () => [
-        { label: 'Maximizar ventana', check: state.max, action: () => setMax(!state.max) },
         { label: 'Barra de estado', check: state.statusBar, action: toggleStatus }
       ]
     },
@@ -585,80 +433,6 @@
     state.statusBar = !state.statusBar;
     win.classList.toggle('no-status', !state.statusBar);
   }
-
-  // ---------- Íconos del escritorio ----------
-
-  const DESK = [
-    { label: 'Sobre mí', art: 'photo', go: 'sobre-mi' },
-    { label: 'Mis juegos', art: 'folder', go: 'proyectos' },
-    { label: 'Habilidades', art: 'tools', go: 'habilidades' },
-    { label: 'Trayectoria', art: 'cap', go: 'trayectoria' },
-    profile.cv && { label: 'CV.pdf', art: 'pdf', href: profile.cv },
-    { label: 'Contacto', art: 'mail', go: 'contacto' },
-    ...socials().filter(s => s.art !== 'discord').map(s => ({ label: s.label, art: s.art, href: s.url }))
-  ].filter(Boolean);
-
-  function deskIcon(item) {
-    const inner = [art(item.art), h('span', { class: 'dicon__label' }, item.label)];
-    const select = node => {
-      document.querySelectorAll('.dicon.is-selected').forEach(n => n.classList.remove('is-selected'));
-      node.classList.add('is-selected');
-    };
-    if (item.href) {
-      return h('a', { class: 'dicon', href: item.href, target: '_blank', rel: 'noopener', onclick: e => select(e.currentTarget) }, inner);
-    }
-    return h('button', {
-      class: 'dicon',
-      type: 'button',
-      onclick: e => {
-        select(e.currentTarget);
-        item.action ? item.action() : goTo(item.go);
-      }
-    }, inner);
-  }
-
-  byId('icons').replaceChildren(...DESK.map(item => h('li', {}, deskIcon(item))));
-  byId('trash-spot').append(deskIcon({
-    label: 'Papelera de reciclaje',
-    art: 'trash',
-    action: () => message({ title: 'Papelera de reciclaje', body: 'La papelera está vacía.' })
-  }));
-
-  // Tocar el escritorio desactiva la ventana; arrastrar dibuja el rectángulo de selección
-  const desktop = byId('desktop');
-  const selection = byId('selection');
-  desktop.addEventListener('pointerdown', e => {
-    if (e.target.closest('.dicon, .win, .dropdown')) return;
-    closeStart({ restore: false });
-    setActive(false);
-    closeMenus();
-    document.querySelectorAll('.dicon.is-selected').forEach(n => n.classList.remove('is-selected'));
-    if (e.button !== 0 || isPhone()) return;
-    const origin = { x: e.clientX, y: e.clientY };
-    const icons = [...document.querySelectorAll('.dicon')];
-    desktop.setPointerCapture(e.pointerId);
-    const move = ev => {
-      const x1 = Math.min(origin.x, ev.clientX);
-      const y1 = Math.min(origin.y, ev.clientY);
-      const x2 = Math.max(origin.x, ev.clientX);
-      const y2 = Math.max(origin.y, ev.clientY);
-      Object.assign(selection.style, { left: `${x1}px`, top: `${y1}px`, width: `${x2 - x1}px`, height: `${y2 - y1}px` });
-      selection.hidden = x2 - x1 < 3 && y2 - y1 < 3;
-      icons.forEach(icon => {
-        const r = icon.getBoundingClientRect();
-        icon.classList.toggle('is-selected', r.left < x2 && r.right > x1 && r.top < y2 && r.bottom > y1);
-      });
-    };
-    const up = () => {
-      selection.hidden = true;
-      desktop.removeEventListener('pointermove', move);
-      desktop.removeEventListener('pointerup', up);
-      desktop.removeEventListener('pointercancel', up);
-    };
-    desktop.addEventListener('pointermove', move);
-    desktop.addEventListener('pointerup', up);
-    desktop.addEventListener('pointercancel', up);
-  });
 
   // ---------- Menú de inicio ----------
 
@@ -753,13 +527,13 @@
     startMenu.hidden = !open;
     startBtn.setAttribute('aria-expanded', String(open));
     if (open) {
-      activeBeforeStart = state.mode === 'normal' && !win.classList.contains('is-inactive');
+      activeBeforeStart = !win.classList.contains('is-inactive');
       closeMenus();
       setActive(false);
       startMenu.querySelector('.sm__item')?.focus({ preventScroll: true });
     } else {
       startMenu.closeFly?.();
-      if (restore && activeBeforeStart && state.mode === 'normal') setActive(true);
+      if (restore && activeBeforeStart) setActive(true);
       activeBeforeStart = false;
     }
   }
@@ -897,7 +671,7 @@
     document.body.classList.remove('is-dim');
     welcome(() => {
       withFrame((doc, w) => w.scrollTo({ top: 0, behavior: 'auto' }));
-      reopen();
+      setActive(true);
     });
   }
 
@@ -976,13 +750,10 @@
 
   renderStart();
   renderTray();
-  state.box = defaultBox();
-  applyBox();
-  setMax(innerWidth < 1100 && !isPhone());
   frame.src = `${PAGE}${location.hash}`;
 
   // Al entrar, el portfolio ya está abierto: sin pantalla previa, sin animación y sin
   // nada encima. La disponibilidad está en el punto verde de la bandeja (que abre el
   // globo) y en la barra de estado; la bienvenida queda solo para "Reiniciar".
-  show({ from: 'none' });
+  setActive(true);
 })();

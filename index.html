@@ -25,19 +25,14 @@
   </div>
 
   <main class="desktop" id="desktop">
-    <ul class="icons" id="icons" aria-label="Escritorio"></ul>
-    <div class="trash-spot" id="trash-spot"></div>
-    <div class="selection" id="selection" hidden></div>
-
-    <!-- La web de siempre, abierta en una ventana -->
-    <section class="win win--main is-gone" id="win" aria-labelledby="win-title">
+    <!-- La web de siempre, abierta en una ventana que ocupa toda la pantalla -->
+    <section class="win win--main" id="win" aria-labelledby="win-title">
       <header class="win__bar" id="win-bar">
         <span class="win__icon" id="win-icon"></span>
         <h2 class="win__title" id="win-title">Francisco Peret — Portfolio</h2>
         <div class="win__controls">
-          <button class="win__btn" id="btn-min" type="button" aria-label="Minimizar"></button>
-          <button class="win__btn win__btn--max" id="btn-max" type="button" aria-label="Maximizar"></button>
-          <button class="win__btn win__btn--close" id="btn-close" type="button" aria-label="Cerrar"></button>
+          <button class="win__btn win__btn--max" id="btn-max" type="button" aria-label="Restaurar" aria-disabled="true" title="La ventana ocupa toda la pantalla"></button>
+          <button class="win__btn win__btn--close" id="btn-close" type="button" aria-label="Apagar el equipo" title="Apagar el equipo"></button>
         </div>
       </header>
       <nav class="menubar" id="menubar" aria-label="Menú de la ventana"></nav>
@@ -47,7 +42,6 @@
       <footer class="statusbar">
         <span class="statusbar__cell statusbar__cell--main" id="status-main">Cargando…</span>
         <span class="statusbar__cell" id="status-side"></span>
-        <span class="grip" id="grip" aria-hidden="true"></span>
       </footer>
     </section>
   </main>
@@ -58,7 +52,7 @@
       <span class="start__label">inicio</span>
     </button>
     <div class="taskbar__apps">
-      <button class="task" id="task" type="button" hidden>
+      <button class="task" id="task" type="button">
         <span class="task__icon" id="task-icon"></span>
         <span class="task__label">Francisco Peret — Portfolio</span>
       </button>

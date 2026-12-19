@@ -770,7 +770,7 @@
       {
         "name": "desk-window",
         "value": "0 0 0 1px #0a2f9e, 4px 8px 26px -6px rgb(0 0 0 / 0.45)",
-        "purpose": "Frame: the open window; inactive 0 0 0 1px #5e7cc6, 4px 8px 26px -10px rgb(0 0 0 / 0.35); none when maximised."
+        "purpose": "Frame: dialog windows; inactive 0 0 0 1px #5e7cc6, 4px 8px 26px -10px rgb(0 0 0 / 0.35). The main window has none (it fills the screen)."
       },
       {
         "name": "desk-start-menu",
@@ -801,11 +801,6 @@
         "name": "desk-sheen",
         "value": "inset 0 1px 0 rgb(255 255 255 / 0.35)",
         "purpose": "Frame: white top highlight on title bars and the start button."
-      },
-      {
-        "name": "desk-icon-lift",
-        "value": "filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.35)); label text-shadow 1px 1px 1px #000, 0 0 3px rgb(0 0 0 / 0.55)",
-        "purpose": "Frame: desktop icons on the wallpaper."
       },
       {
         "name": "desk-dim",
@@ -895,16 +890,6 @@
         "purpose": "Frame: the window is open at first paint."
       },
       {
-        "name": "desk-open",
-        "value": "opacity 0 + scale(.97) to none, 260ms cubic-bezier(.2,.8,.3,1); from the task button 240ms, same curve",
-        "purpose": "Frame: reopening or restoring the window."
-      },
-      {
-        "name": "desk-minimise",
-        "value": "transform to the task button's box + opacity 0.2, 240ms cubic-bezier(.4,0,.7,1); then visibility hidden",
-        "purpose": "Frame: minimise; the site keeps its scroll position."
-      },
-      {
         "name": "desk-close",
         "value": "opacity 0 + scale(.98), 140ms ease-in",
         "purpose": "Frame: close window."
@@ -961,10 +946,6 @@
         "value": "560px"
       },
       {
-        "name": "desk-maximise",
-        "value": "1100px (window opens maximised below this width)"
-      },
-      {
         "name": "desk-touch",
         "value": "max-width 759px or max-height 499px (window fills the desktop, 40px taskbar, 4-column icons)"
       }
@@ -997,7 +978,7 @@
       {
         "name": "btn",
         "value": "linear-gradient(180deg, #6b9cf8 0%, #3a78f2 40%, #1c5ae4 55%, #2f6cf0 85%, #4a85f6 100%)",
-        "purpose": "Minimise and maximise controls."
+        "purpose": "The restore control (shown disabled; the window is always maximised)."
       },
       {
         "name": "btn-close",
@@ -1178,25 +1159,17 @@
       "css": ".ds-xpbtn{min-width:75px;height:23px;padding:0 12px;border:1px solid #003c74;border-radius:3px;background:linear-gradient(180deg,#fff 0%,#f6f5f0 60%,#e3e0d5 100%);color:#000;font:12px Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;cursor:pointer}.ds-xpbtn:hover{box-shadow:inset 0 1px 0 #fff0cf,inset 0 -2px 0 #f5b546,inset 1px 0 0 #fbd889,inset -1px 0 0 #fbd889}.ds-xpbtn:focus-visible{outline:1px dotted #000;outline-offset:-4px;box-shadow:inset 0 0 0 1px #9dbbeb,inset 0 -2px 0 #6c95dc}.ds-xpbtn:active{background:linear-gradient(180deg,#e3e0d5,#f1f0ea)}"
     },
     {
-      "name": "Desktop Icon",
-      "kind": "custom",
-      "refersTo": "desk-icon",
-      "description": "Frame: 40px hand-drawn icon over a shadowed white label; the selected label takes Selection Blue.",
-      "html": "<button class=\"ds-dicon\"><span class=\"ds-dicon-ico\"><svg viewBox=\"0 0 48 48\"><defs><linearGradient id=\"dsb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6d27a\"/><stop offset=\"1\" stop-color=\"#d99f33\"/></linearGradient><linearGradient id=\"dsf\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fdeaa9\"/><stop offset=\".5\" stop-color=\"#f6cf63\"/><stop offset=\"1\" stop-color=\"#e8b240\"/></linearGradient></defs><path d=\"M4 11a3 3 0 0 1 3-3h11l4 4h19a3 3 0 0 1 3 3v24a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z\" fill=\"url(#dsb)\" stroke=\"#a8781a\"/><path d=\"M3.5 21a3 3 0 0 1 3-3h35a3 3 0 0 1 3 3l-1.6 17.2a3 3 0 0 1-3 2.8H8.1a3 3 0 0 1-3-2.8z\" fill=\"url(#dsf)\" stroke=\"#b8861c\"/></svg></span><span class=\"ds-dicon-label\">Mis juegos</span></button>",
-      "css": ".ds-dicon{display:flex;flex-direction:column;align-items:center;gap:3px;width:84px;padding:3px 2px;border:0;background:#3b80e0;color:#fff;font:12px/1.2 Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;cursor:pointer}.ds-dicon-ico{width:40px;height:40px;filter:drop-shadow(1px 2px 1px rgb(0 0 0 / .35))}.ds-dicon-ico svg{display:block;width:100%;height:100%}.ds-dicon-label{padding:1px 3px;text-shadow:1px 1px 1px #000,0 0 3px rgb(0 0 0 / .55)}.ds-dicon:hover .ds-dicon-label{text-decoration:underline}.ds-dicon:focus-visible{outline:none}.ds-dicon:focus-visible .ds-dicon-label{background:#316ac5;text-shadow:none;outline:1px dotted #fff}.ds-dicon:focus-visible .ds-dicon-ico{filter:drop-shadow(1px 2px 1px rgb(0 0 0 / .35)) brightness(.78) sepia(.7) hue-rotate(178deg) saturate(2.6)}"
-    },
-    {
       "name": "Balloon",
       "kind": "custom",
       "refersTo": "desk-balloon",
-      "description": "Frame: tray notice with a tail; opens from the tray dot, on closing the window and for the secret code; never on arrival.",
+      "description": "Frame: tray notice with a tail; opens from the tray dot and for the secret code; never on arrival.",
       "html": "<div class=\"ds-balloon\" role=\"status\"><p class=\"ds-balloon-title\"><span class=\"ds-dot\"></span>Disponible</p><p>Abierto a mi primera experiencia profesional. Escribime a <a href=\"#\">nombre@correo.com</a>.</p><button class=\"ds-balloon-x\" aria-label=\"Cerrar aviso\"><svg viewBox=\"0 0 10 10\"><path d=\"M2 2l6 6M8 2 2 8\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></button></div>",
       "css": ".ds-balloon{position:relative;width:300px;padding:9px 28px 11px 11px;border:1px solid #000;border-radius:8px;background:#ffffe1;box-shadow:3px 3px 6px rgb(0 0 0 / .3);font:12px/1.4 Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;color:#000}.ds-balloon p{margin:0}.ds-balloon::before,.ds-balloon::after{content:'';position:absolute;width:0;height:0;border-style:solid}.ds-balloon::before{right:26px;bottom:-13px;border-width:13px 0 0 15px;border-color:#000 transparent transparent}.ds-balloon::after{right:27px;bottom:-11px;border-width:11px 0 0 13px;border-color:#ffffe1 transparent transparent}.ds-balloon .ds-balloon-title{display:flex;align-items:center;gap:6px;margin-bottom:4px;font-weight:700}.ds-balloon a{color:#0b46c2}.ds-dot{width:9px;height:9px;border:1px solid #1b7a33;border-radius:50%;background:linear-gradient(180deg,#a8f0b8,#3cc45c 55%,#23963e)}.ds-balloon-x{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:16px;height:16px;padding:3px;border:1px solid #a7a7a7;border-radius:3px;background:#ffffe1;color:#555;cursor:pointer}.ds-balloon-x svg{width:9px;height:9px}.ds-balloon-x:hover{border-color:#c4452a;background:linear-gradient(180deg,#f2a083 0%,#e86a43 40%,#d6491f 55%,#e15f37 85%,#ec7d58 100%);color:#fff}.ds-balloon-x:focus-visible{outline:1px dotted #000;outline-offset:1px}"
     }
   ],
   "narrative": {
     "northStar": "The Program Already Running (frame), wrapping The Night-Sea Boot Sequence (site)",
-    "overview": "The system has two layers. The outer layer, the frame (`index.html`, `css/escritorio.css`, `js/escritorio.js`, `assets/fondo-escritorio.svg`), is an original early-2000s desktop: a hand-drawn sky-and-hill wallpaper, glossy blue window chrome, beige menu and status bars, a green start button, a blue taskbar and tray. The inner layer, the site (`portfolio.html`, `css/style.css`, `js/main.js`), is the dark night-sea portfolio, loaded unchanged in the frame's one window as `portfolio.html?ventana`. The frame wraps the site; it never restyles it. The site also works on its own as `portfolio.html`.\n\nThe frame is a program already running: the window is open at first paint, maximised or nearly so, showing the site's hero with nothing in front of it. Everything around it (desktop icons, the start menu and its cascading games list, the window's menus, the tray, the status bar) is a shortcut into that same scrolling page or into the site's own project modal. Nothing has to be opened to be read. The frame is light, glossy and dense in the manner of its era (12px Tahoma, 1px bevels, gradient sheens); the site keeps its dark, calm, generous voice inside. The FP mark (a Night River square with a Sky stroke and Sky \"FP\") is the bridge: it is the only frame artwork drawn in the site's palette, and it sits on the start button, the window's title bar and its task button.\n\nEverything in the frame is original. The wallpaper, the 48px icons, the window controls and the start mark are drawn in SVG for this portfolio; there is no operating-system logo, no stock wallpaper photograph and no real product name. The grass of the wallpaper carries the site's own wave lines (two summed sines, period 1440), so the outer world is drawn with the inner world's line.\n\nThe materials are Francisco's itch.io page (franpe.itch.io): a deep night-navy ground, thin pale-blue wave lines, a line-drawn mate gourd, pale blue-grey Outfit type and a small diamond. The composition is not the itch page. It is a game booting up: a title screen over a live sea of lines, its text set as one block centred on the screen but left-aligned inside, which the scroll tilts into perspective until the player card is dealt up out of the water and a HUD prompt invites the player in. The rest of the page keeps that editorial left axis: thin headings that slide up from a mask with a rule running out to a diamond, and boxed project cards that tilt and sink under the cursor like physical cards.\n\nDensity is calm and generous, on one strong left axis. Display type is thin (Outfit 200) and very large; informational and interactive type is 400–600. Structure is drawn with 1px hairlines and tonal panels. Line work in the single sky-blue accent is the decoration: the sea, the mate, rules, diamonds. Light is not a surface treatment; it exists only where the cursor is (the sea's cursor light, the Contacto light, the card glare). Screenshots and video are the proof and carry the most colour.\n\nDark only, by the user's decision. The user's revision-2 direction rejects reproducing the itch banner layout and the centred-hero template; the near-black + neon-lime developer palette remains an anti-reference.",
+    "overview": "The system has two layers. The outer layer, the frame (`index.html`, `css/escritorio.css`, `js/escritorio.js`, `assets/fondo-escritorio.svg`), is an original early-2000s desktop: a hand-drawn sky-and-hill wallpaper, glossy blue window chrome, beige menu and status bars, a green start button, a blue taskbar and tray. The inner layer, the site (`portfolio.html`, `css/style.css`, `js/main.js`), is the dark night-sea portfolio, loaded unchanged in the frame's one window as `portfolio.html?ventana`. The frame wraps the site; it never restyles it. The site also works on its own as `portfolio.html`.\n\nThe frame is a program already running: the window fills the screen at first paint and stays that way, showing the site's hero with nothing in front of it. It cannot be minimised, resized or closed down to an empty desktop, so the visitor never leaves this one screen. Everything around it (the start menu and its cascading games list, the window's menus, the tray, the status bar) is a shortcut into that same scrolling page or into the site's own project modal. Nothing has to be opened to be read. The frame is light, glossy and dense in the manner of its era (12px Tahoma, 1px bevels, gradient sheens); the site keeps its dark, calm, generous voice inside. The FP mark (a Night River square with a Sky stroke and Sky \"FP\") is the bridge: it is the only frame artwork drawn in the site's palette, and it sits on the start button, the window's title bar and its task button.\n\nEverything in the frame is original. The wallpaper, the 48px icons, the window controls and the start mark are drawn in SVG for this portfolio; there is no operating-system logo, no stock wallpaper photograph and no real product name. The grass of the wallpaper carries the site's own wave lines (two summed sines, period 1440), so the outer world is drawn with the inner world's line.\n\nThe materials are Francisco's itch.io page (franpe.itch.io): a deep night-navy ground, thin pale-blue wave lines, a line-drawn mate gourd, pale blue-grey Outfit type and a small diamond. The composition is not the itch page. It is a game booting up: a title screen over a live sea of lines, its text set as one block centred on the screen but left-aligned inside, which the scroll tilts into perspective until the player card is dealt up out of the water and a HUD prompt invites the player in. The rest of the page keeps that editorial left axis: thin headings that slide up from a mask with a rule running out to a diamond, and boxed project cards that tilt and sink under the cursor like physical cards.\n\nDensity is calm and generous, on one strong left axis. Display type is thin (Outfit 200) and very large; informational and interactive type is 400–600. Structure is drawn with 1px hairlines and tonal panels. Line work in the single sky-blue accent is the decoration: the sea, the mate, rules, diamonds. Light is not a surface treatment; it exists only where the cursor is (the sea's cursor light, the Contacto light, the card glare). Screenshots and video are the proof and carry the most colour.\n\nDark only, by the user's decision. The user's revision-2 direction rejects reproducing the itch banner layout and the centred-hero template; the near-black + neon-lime developer palette remains an anti-reference.",
     "keyCharacteristics": [
       "Two layers: a light, glossy early-2000s desktop frame around the unchanged dark night-sea site.",
       "The window is open on arrival with nothing over it; no splash, no file to open.",
@@ -1216,7 +1189,7 @@
     "rules": [
       {
         "name": "The Selection Blue Rule",
-        "body": "In the frame, every hovered, focused or selected row (menu items, dropdown items, start-menu and flyout items, desktop icon labels) is a Selection Blue fill with white text. Glossy chrome (window controls, start button, task button) answers hover by brightening, not by changing colour.",
+        "body": "In the frame, every hovered, focused or selected row (menu items, dropdown items, start-menu and flyout items) is a Selection Blue fill with white text. Glossy chrome (window controls, start button, task button) answers hover by brightening, not by changing colour.",
         "section": "colors"
       },
       {
@@ -1266,7 +1239,7 @@
       }
     ],
     "dos": [
-      "Do keep the window open on arrival with nothing in front of it; every desktop icon, start-menu item and menu entry jumps the same page or opens the site's own modal.",
+      "Do keep the window open on arrival with nothing in front of it; every start-menu item and menu entry jumps the same page or opens the site's own modal.",
       "Do use Selection Blue with white text for every hovered, focused or selected row and icon label in the frame; let glossy chrome brighten on hover instead.",
       "Do light frame chrome from above: multi-stop vertical gradients with a white inset top line, 1px bevels, soft black drop shadows.",
       "Do set frame UI in 12px Tahoma and titles in bold Trebuchet MS through the `--ui` and `--title` stacks (DejaVu Sans Condensed fallback); keep Outfit inside the window.",

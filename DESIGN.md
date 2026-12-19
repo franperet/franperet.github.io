@@ -149,8 +149,6 @@ spacing:
   desk-menubar: "22px"
   desk-statusbar: "23px"
   desk-frame: "4px"
-  desk-window-max: "1240px"
-  desk-icon-cell: "84px"
 components:
   button-primary:
     backgroundColor: "{colors.sky-link}"
@@ -297,13 +295,6 @@ components:
   desk-start-menu-places:
     backgroundColor: "{colors.desk-start-places}"
     textColor: "{colors.desk-start-places-ink}"
-  desk-icon:
-    textColor: "{colors.desk-paper}"
-    typography: "{typography.desk-ui}"
-    width: "84px"
-  desk-icon-selected:
-    backgroundColor: "{colors.desk-select}"
-    textColor: "{colors.desk-paper}"
   desk-balloon:
     backgroundColor: "{colors.desk-balloon}"
     textColor: "{colors.desk-ink}"
@@ -320,7 +311,7 @@ components:
 
 The system has two layers. The outer layer, the frame (`index.html`, `css/escritorio.css`, `js/escritorio.js`, `assets/fondo-escritorio.svg`), is an original early-2000s desktop: a hand-drawn sky-and-hill wallpaper, glossy blue window chrome, beige menu and status bars, a green start button, a blue taskbar and tray. The inner layer, the site (`portfolio.html`, `css/style.css`, `js/main.js`), is the dark night-sea portfolio, loaded unchanged in the frame's one window as `portfolio.html?ventana`. The frame wraps the site; it never restyles it. The site also works on its own as `portfolio.html`.
 
-The frame is a program already running: the window is open at first paint, maximised or nearly so, showing the site's hero with nothing in front of it. Everything around it (desktop icons, the start menu and its cascading games list, the window's menus, the tray, the status bar) is a shortcut into that same scrolling page or into the site's own project modal. Nothing has to be opened to be read. The frame is light, glossy and dense in the manner of its era (12px Tahoma, 1px bevels, gradient sheens); the site keeps its dark, calm, generous voice inside. The FP mark (a Night River square with a Sky stroke and Sky "FP") is the bridge: it is the only frame artwork drawn in the site's palette, and it sits on the start button, the window's title bar and its task button.
+The frame is a program already running: the window fills the screen at first paint and stays that way, showing the site's hero with nothing in front of it. It cannot be minimised, resized or closed down to an empty desktop, so the visitor never leaves this one screen. Everything around it (the start menu and its cascading games list, the window's menus, the tray, the status bar) is a shortcut into that same scrolling page or into the site's own project modal. Nothing has to be opened to be read. The frame is light, glossy and dense in the manner of its era (12px Tahoma, 1px bevels, gradient sheens); the site keeps its dark, calm, generous voice inside. The FP mark (a Night River square with a Sky stroke and Sky "FP") is the bridge: it is the only frame artwork drawn in the site's palette, and it sits on the start button, the window's title bar and its task button.
 
 Everything in the frame is original. The wallpaper, the 48px icons, the window controls and the start mark are drawn in SVG for this portfolio; there is no operating-system logo, no stock wallpaper photograph and no real product name. The grass of the wallpaper carries the site's own wave lines (two summed sines, period 1440), so the outer world is drawn with the inner world's line.
 
@@ -359,7 +350,7 @@ Two palettes that do not mix: the frame's saturated era blues, greens and beiges
 ### Frame Palette (desktop)
 
 #### Primary
-- **Selection Blue** (`desk-select`): the frame's one interaction colour. Hovered, focused and expanded menu-bar items, dropdown items, start-menu items, flyout items; the selected desktop icon's label; the rubber-band selection rectangle (1px border, fill at 28%); text selection.
+- **Selection Blue** (`desk-select`): the frame's one interaction colour. Hovered, focused and expanded menu-bar items, dropdown items, start-menu items, flyout items; text selection.
 - **Frame Blue** (`desk-frame`) and **Frame Dark** (`desk-frame-dark`): the 4px window frame (shading to `#0838c8` at the outer 4px) and its 1px outer ring.
 - **Title Blue** (`desk-title-blue`): the core stop of the title-bar gradient and the window controls; the full sheen is the `bar` gradient in the sidecar.
 - **Inactive Blue** (`desk-inactive`): the frame and title bar of an unfocused window, with title text `#dfe8fb` and controls at 75% opacity.
@@ -387,7 +378,7 @@ Two palettes that do not mix: the frame's saturated era blues, greens and beiges
 - **Night River** (`night-river`) and **Sky Link** (`sky-link`) appear in the frame only as the FP mark and as the ground behind the window's iframe and the flyout's project thumbnails, so a loading window is already the site's colour.
 
 #### Named Rules
-**The Selection Blue Rule.** In the frame, every hovered, focused or selected row (menu items, dropdown items, start-menu and flyout items, desktop icon labels) is a Selection Blue fill with white text. Glossy chrome (window controls, start button, task button) answers hover by brightening, not by changing colour.
+**The Selection Blue Rule.** In the frame, every hovered, focused or selected row (menu items, dropdown items, start-menu and flyout items) is a Selection Blue fill with white text. Glossy chrome (window controls, start button, task button) answers hover by brightening, not by changing colour.
 
 **The Bridge Rule.** The site's palette enters the frame only through the FP mark and the Night River ground behind the window and thumbnails; the frame enters the site only as the in-window classic scrollbar.
 
@@ -438,7 +429,7 @@ Placeholder art tints each project by its own `color` from the data file mixed 1
 - **Start** (`desk-start`, italic 700, 18px; 20px on touch layouts): the "inicio" label, white with a soft dark text shadow.
 - **Menu Name** (`desk-menu-name`, 700, 15px): the name in the start-menu header; the shut-down header is 16px regular.
 - **Window Title** (`desk-window-title`, 700, 13px, 0.2px tracking): title bars, white with a `#0b2a8f` 1px text shadow (none when inactive).
-- **UI** (`desk-ui`, 400, 12px/1.4): menus, items, status bar, task buttons, desktop icon labels (with a black text shadow on the wallpaper), dialogs, balloon (700 title), clock in tabular figures. Start-menu right-column labels are 700.
+- **UI** (`desk-ui`, 400, 12px/1.4): menus, items, status bar, task buttons, dialogs, balloon (700 title), clock in tabular figures. Start-menu right-column labels are 700.
 - **Small** (`desk-small`, 400, 11px): start-menu item descriptions and the header role line.
 
 #### Named Rules
@@ -472,13 +463,13 @@ Placeholder art tints each project by its own `color` from the data file mixed 1
 
 ### Frame Layout (desktop)
 
-The desktop fills the viewport above a fixed taskbar (`desk-taskbar`, 30px). The wallpaper is `cover`, anchored centre-bottom so the hill always shows. Desktop icons sit in a column grid from the top-left (84px cells, 76px rows, filling downward then into a second column); the recycle bin sits bottom-right, 6px in.
+The desktop fills the viewport above a fixed taskbar (`desk-taskbar`, 30px) and holds nothing but the window, which covers it completely. The wallpaper (`cover`, anchored centre-bottom) stays behind it as the desktop's fill but is not seen in use. There are no desktop icons.
 
-**The window.** On arrival it is placed 100px from the left (clear of the icon column), up to `desk-window-max` (1240px) wide while leaving 96px on the right for the recycle bin, centred in what remains, 12px from the top and 16px above the taskbar. Under 1100px wide it opens maximised (frame, corners and shadow removed, title bar square). It can be dragged by the title bar (always keeping 90px on screen), resized from the status-bar grip (minimum 480 × 320), maximised, minimised to its task button and closed; the iframe ignores the pointer while dragging or resizing. Its inner stack is title bar 30px, menu bar 22px, the site, status bar 23px; the status bar can be hidden from "Ver".
+**The window.** Always maximised: it fills the desktop edge to edge (no outer frame, corners or shadow; the title bar is square) and is on screen from first paint. It cannot be dragged, resized or minimised; the close control opens the shut-down dialog instead of leaving an empty desktop, and the task button only returns focus to it. Its inner stack is title bar 30px, menu bar 22px, the site, status bar 23px; the status bar can be hidden from "Ver".
 
 **Start menu.** 400px wide (max 100vw) above the taskbar at the left: a 64px blue header with photo, name and role; two equal columns (programs on white, places on Places Blue); a 42px blue footer with "Apagar". "Todos los juegos" opens a 290px flyout from the column split listing every project with a 30 × 20 thumbnail, scrolling if taller than the viewport.
 
-**Phones and short screens** (`max-width: 759px` or `max-height: 499px`): the taskbar is 40px plus the bottom safe area; the window always fills the desktop with a 38px title bar (plus top safe area), 28px controls, and no maximise control, menu bar or status bar. The icons become a 4-column grid with 46px icons, revealed by minimising. The task button stretches (max 230px), the tray status dot hides, the flyout spans the menu width above the footer, the balloon spans the screen, and the welcome screen stacks.
+**Phones and short screens** (`max-width: 759px` or `max-height: 499px`): the taskbar is 40px plus the bottom safe area; the window keeps filling the screen, with a 38px title bar (plus top safe area), a 28px close control and no restore control, menu bar or status bar. The task button stretches (max 230px), the tray status dot hides, the flyout spans the menu width above the footer, the balloon spans the screen, and the welcome screen stacks.
 
 ### Site Layout (portfolio.html)
 
@@ -507,13 +498,12 @@ Breakpoints, as built:
 The frame's depth is the era's: glossy vertical gradients with an inset white top highlight (`inset 0 1px 0 rgb(255 255 255 / 0.35)`), 1px bevels (white on one side, darker on the other) for raised and sunken cells, and soft black drop shadows under floating things. Inactive and pressed states darken or desaturate rather than move.
 
 #### Shadow Vocabulary
-- **Window** (`box-shadow: 0 0 0 1px #0a2f9e, 4px 8px 26px -6px rgb(0 0 0 / 0.45)`): the open window; inactive `0 0 0 1px #5e7cc6, 4px 8px 26px -10px rgb(0 0 0 / 0.35)`; none when maximised.
+- **Window** (`box-shadow: 0 0 0 1px #0a2f9e, 4px 8px 26px -6px rgb(0 0 0 / 0.45)`): dialog windows; inactive `0 0 0 1px #5e7cc6, 4px 8px 26px -10px rgb(0 0 0 / 0.35)`. The main window has none, since it fills the screen.
 - **Start menu** (`box-shadow: 2px -2px 8px rgb(0 0 0 / 0.45)`).
 - **Menu drop** (`box-shadow: 2px 2px 3px rgb(0 0 0 / 0.35)`): menu-bar dropdowns; the flyout uses `2px 2px 5px rgb(0 0 0 / 0.45)`.
 - **Balloon** (`box-shadow: 3px 3px 6px rgb(0 0 0 / 0.3)`).
 - **Shut-down dialog** (`box-shadow: 4px 6px 20px rgb(0 0 0 / 0.5)`).
 - **Start button** (`box-shadow: inset -2px -1px 3px rgb(0 0 0 / 0.25), inset 0 1px 0 rgb(255 255 255 / 0.35), 2px 0 3px -1px rgb(0 0 0 / 0.45)`); pressed `inset 1px 2px 4px rgb(0 0 0 / 0.45)`.
-- **Icon lift** (`filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.35))`): desktop icons on the wallpaper, with a `1px 1px 1px #000` label shadow.
 
 #### Named Rules
 **The Era Gloss Rule.** Frame chrome is lit from above: multi-stop vertical gradients with a white inset top line. Flat fills are reserved for the beige face, white menus and the cream balloon.
@@ -541,7 +531,7 @@ The scrolled header is translucent ground (`rgb(13 24 40 / 0.86)`) with a 12px b
 
 ### Frame Shapes (desktop)
 
-Rounded only where the era rounded: 8px top corners on windows, the start menu and the balloon (all four on the balloon, which has a tail drawn from two border triangles, bottom-right above the tray); 3px on window controls, task buttons, dialog buttons and the balloon close; the start button is a pill cut flat on the left (`0 11px 11px 0`); the shut-down dialog 6px; the photo icon 4px with a 2px white border. Everything else is square: menu bar, dropdowns, status cells, flyout. Status dots are circles. The FP mark is a rounded square (rx 5 on a 24 grid) with a 1.6 Sky stroke. Window controls are 21px squares with a 1px white border and 13px white glyphs (minimise bar, maximise and restore boxes, a round-capped close X).
+Rounded only where the era rounded: 8px top corners on windows, the start menu and the balloon (all four on the balloon, which has a tail drawn from two border triangles, bottom-right above the tray); 3px on window controls, task buttons, dialog buttons and the balloon close; the start button is a pill cut flat on the left (`0 11px 11px 0`); the shut-down dialog 6px; the photo icon 4px with a 2px white border. Everything else is square: menu bar, dropdowns, status cells, flyout. Status dots are circles. The FP mark is a rounded square (rx 5 on a 24 grid) with a 1.6 Sky stroke. Window controls are 21px squares with a 1px white border and 13px white glyphs (a restore box, shown disabled at 50%, and a round-capped close X).
 
 ### Site Shapes (portfolio.html)
 
@@ -556,13 +546,13 @@ Rules are 1px Sky Line from the heading to the diamond. Covers are 16:9, clipped
 ### Frame Components (desktop)
 
 #### Window (signature)
-The one window. A 4px Frame Blue border with 8px top corners and the window shadow; the 30px title bar carries the 16px FP mark, the bold title and three controls (blue minimise and maximise, red close; hover brightens 1.15 on fine pointers, press darkens 0.85, disabled 50%). Unfocused, everything fades to Inactive Blue. The view behind the iframe is Night River. Maximised, the frame, corners and shadow disappear.
+The one window, always filling the screen above the taskbar, so it has no outer frame, corners or shadow. The 30px title bar carries the 16px FP mark, the bold title and two controls: a blue restore control, disabled at 50% (as on the era's fixed-size windows), and the red close, which opens the shut-down dialog. Hover brightens 1.15 on fine pointers, press darkens 0.85. Unfocused, the bar fades to Inactive Blue. The view behind the iframe is Night River.
 
 #### Menu Bar and Dropdowns
 Beige 22px bar: Archivo, Ver, Ir a, Favoritos, Ayuda. Items are 12px with 7px side padding; hover, focus and open are Selection Blue with white text. Dropdowns are white, min 200px, 1px Face Line border, menu-drop shadow; rows are 12px with an 18px lead slot (16px icon or a 12px check), separated by 1px Face Line rules.
 
 #### Status Bar
-Beige 23px bar with a white top edge; sunken cells (a flexible main cell naming the section in view, a side cell) and a 14px dotted grip for resizing.
+Beige 23px bar with a white top edge; sunken cells (a flexible main cell naming the section in view, a side cell).
 
 #### Dialog Button
 The era's push button: 75 × 23px minimum, 3px, 1px `#003c74` border, white-to-`#e3e0d5` gradient, 12px black text. Hover adds the amber inset rim; focus a 1px dotted inner outline with a blue inset rim; press inverts the gradient.
@@ -579,14 +569,14 @@ The taskbar is the blue `taskbar-bg` gradient. The window's task button is 210px
 #### Start Menu (signature)
 White panel with 8px top corners and a `#0b3a9c` border. Header band with the 48px photo, bold name and role, underlined by the orange band line. Left column: section shortcuts with 30px icons, bold 12px label and 11px grey description; right column on Places Blue with 22px icons and bold navy labels. "Todos los juegos" (bold, centred) opens the flyout on hover after 120ms (closing after 300ms) or on click; flyout rows are a 30 × 20 thumbnail plus the project name and open the site's project modal. Footer band with "Apagar" (hover is white at 16%).
 
-#### Desktop Icon
-84px wide: a 40px hand-drawn icon over a white 12px label with a black text shadow. One click opens; on fine pointers the label underlines on hover (single-click mode). Selected or focused, the icon is tinted blue and the label takes a Selection Blue fill (focus adds a dotted white outline). Icons drawn for this desktop: folder with a project cover peeking out, red toolbox, mortarboard with a gold tassel, PDF page, envelope, house, recycle bin, info and gamepad badges, the photo, and glossy rounded brand tiles (itch.io, GitHub, LinkedIn, Discord) for the profile links. Each 48px icon is SVG with gradient fills, a darker outline and, on tiles, a white top sheen.
+#### Icon Set
+Hand-drawn 48px SVG icons for the start menu, dropdowns, status bar and dialogs: folder with a project cover peeking out, red toolbox, mortarboard with a gold tassel, PDF page, envelope, house, info and gamepad badges, power and restart tiles, the photo, and glossy rounded brand tiles (itch.io, GitHub, LinkedIn, Discord) for the profile links. Each is SVG with gradient fills, a darker outline and, on tiles, a white top sheen.
 
 #### Balloon
-The tray notice: cream, 1px black border, 8px corners, tail bottom-right, 300px wide (full width on phones), 700 title with a 16px icon or the status dot, a 16px close that turns red on hover. It rises 6px in over 220ms and clears after 9s (availability 10s). It never shows on arrival; it answers the tray dot, closing the window, and the secret code.
+The tray notice: cream, 1px black border, 8px corners, tail bottom-right, 300px wide (full width on phones), 700 title with a 16px icon or the status dot, a 16px close that turns red on hover. It rises 6px in over 220ms and clears after 9s (availability 10s). It never shows on arrival; it answers the tray dot and the secret code.
 
 #### Shut Down, Off and Welcome Screens
-"Apagar" greys the desktop and taskbar (`grayscale(1) brightness(0.85)` over 1.4s) under a 340px shut-down dialog: navy header and footer bands, a blue gradient body with three 36px options. Off is a black full-screen dialog with a 28px Trebuchet thank-you, the email and a bordered power-on button. Restarting plays the welcome screen (Welcome Blue field between 78px navy bands with fading light lines, italic "bienvenido", a 1px divider, photo and name) for 1.5s or until clicked; it plays only after a restart, never on arrival.
+"Apagar" (start menu, Archivo, or the window's close control) greys the window and taskbar (`grayscale(1) brightness(0.85)` over 1.4s) under a 340px shut-down dialog: navy header and footer bands, a blue gradient body with three 36px options. Off is a black full-screen dialog with a 28px Trebuchet thank-you, the email and a bordered power-on button. Restarting plays the welcome screen (Welcome Blue field between 78px navy bands with fading light lines, italic "bienvenido", a 1px divider, photo and name) for 1.5s or until clicked; it plays only after a restart, never on arrival.
 
 #### FP Mark (bridge)
 A 24-unit rounded square in Night River with a Sky stroke and Sky bold Tahoma "FP". Used at 16px in the title bar and task button and 20px on the start button.
@@ -596,8 +586,7 @@ Applied to the site only inside the window and only on fine pointers: 17px, trac
 
 #### Frame Motion
 - **Arrival:** the window is shown with no animation (`from: 'none'`).
-- **Open / restore:** fade in from scale 0.97, 260ms `cubic-bezier(.2,.8,.3,1)`; from the task button it flies from the task button's box (240ms, same curve).
-- **Minimise:** flies to the task button and fades to 0.2, 240ms `cubic-bezier(.4,0,.7,1)`; hidden by `visibility` so the site keeps its scroll position.
+- **Window:** never animates in or out; it is on screen from first paint and stays.
 - **Close:** fade and scale to 0.98, 140ms ease-in.
 - **Balloon:** 220ms ease-out rise. **Welcome:** 200ms in, 1.5s hold, 450ms out. **Dim:** 1.4s filter.
 - **Secret code:** a burst of 56 rotated 9px squares in the frame colours (1.2s); an easter egg, not a precedent.
@@ -683,7 +672,7 @@ A generated SVG gourd (120×160) drawn in Mist strokes with round caps: seven `p
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the window open on arrival with nothing in front of it; every desktop icon, start-menu item and menu entry jumps the same page or opens the site's own modal.
+- **Do** keep the window open on arrival with nothing in front of it; every start-menu item and menu entry jumps the same page or opens the site's own modal.
 - **Do** use Selection Blue with white text for every hovered, focused or selected row and icon label in the frame; let glossy chrome brighten on hover instead.
 - **Do** light frame chrome from above: multi-stop vertical gradients with a white inset top line, 1px bevels, soft black drop shadows.
 - **Do** set frame UI in 12px Tahoma and titles in bold Trebuchet MS through the `--ui` and `--title` stacks (DejaVu Sans Condensed fallback); keep Outfit inside the window.
