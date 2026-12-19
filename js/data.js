@@ -2,13 +2,13 @@ const PORTFOLIO = {
   profile: {
     name: "Francisco Peret",
     initials: "FP",
-    roles: ["Game Developer", "Gameplay Programmer", "Unity · Unreal · C#"],
-    lead: "Estudio desarrollo de videojuegos y programo tanto en Unity con C# como en Unreal con Blueprints. Trabajo en 2D y 3D, también en multijugador.",
+    roles: ["Game Developer", "Gameplay Programmer", "Realidad virtual", "Unity · Unreal · C#"],
+    lead: "Estudio desarrollo de videojuegos y programo tanto en Unity con C# como en Unreal con Blueprints, en 2D, 3D, realidad virtual y multijugador. También me encargo del testeo y del análisis de métricas de mis proyectos.",
     location: "Argentina",
     status: "Abierto a mi primera experiencia profesional",
     email: "francisco.peret99@gmail.com",
     cv: "assets/cv/Francisco-Peret-CV.pdf",
-    photo: "",
+    photo: "assets/img/francisco.jpg",
     links: {
       github: "https://github.com/franperet",
       itch: "https://franpe.itch.io/",
@@ -19,12 +19,12 @@ const PORTFOLIO = {
 
   card: [
     ["Clase", "Game Developer"],
-    ["Especialidad", "Programación y game design"],
+    ["Especialidad", "Programación, game design y QA"],
     ["Motores", "Unity · Unreal"],
     ["Lenguajes", "C# · Blueprints"]
   ],
 
-  filters: ["Unity", "Unreal Engine", "2D", "3D", "Sin motor", "En desarrollo"],
+  filters: ["Unity", "Unreal Engine", "2D", "3D", "Realidad virtual", "Sin motor", "En desarrollo"],
 
   projects: [
     {
@@ -180,7 +180,7 @@ const PORTFOLIO = {
         "Vitrinas con cartelas que se activan al acercarse y mirarlas, y modelos de las criaturas hechos para el proyecto",
         "Parte de una expansión transmedia: afiches y fichas de colección pensados para escanearse en realidad aumentada"
       ],
-      tags: ["Unity", "C#", "3D", "VR", "Meta Quest", "Terror"],
+      tags: ["Unity", "C#", "3D", "Realidad virtual", "Meta Quest", "Terror"],
       color: "#b3120c",
       cover: "assets/img/meta/portada.jpg",
       images: [
@@ -376,6 +376,7 @@ const PORTFOLIO = {
       category: "Herramientas",
       items: [
         { name: "Git y GitHub", detail: "Control de versiones y trabajo en equipo" },
+        { name: "Unity Analytics", detail: "Métricas de juego para testear y balancear" },
         { name: "Visual Studio", detail: "Desarrollo y depuración en C#" },
         { name: "Twine", detail: "Narrativa ramificada en formato Harlowe" }
       ]
@@ -392,23 +393,32 @@ const PORTFOLIO = {
 
   education: [
     {
-      period: "En curso",
+      period: "2024 – En curso",
       title: "Licenciatura en Desarrollo de Videojuegos",
       place: "UADE · Universidad Argentina de la Empresa",
       detail: "Programación, diseño de niveles, realidad virtual y desarrollo de juegos en equipo."
+    },
+    {
+      period: "Secundario completo",
+      title: "Bachiller en Economía y Administración",
+      place: "Instituto Monseñor César Caneva",
+      detail: ""
     }
   ],
 
   experience: [],
 
   about: {
-    photo: "assets/img/francisco.jpg",
+    photo: "",
     paragraphs: [
       "Me gusta crear juegos de punta a punta: pensar una mecánica, programarla y ajustarla hasta que se sienta bien en las manos de quien juega.",
-      "Por eso me muevo entre la programación y el game design. Trabajé en Unity y en Unreal, en 2D y en 3D, y uso cada proyecto para sumar algo nuevo: multijugador en red, narrativa ramificada, level design o juegos programados sin motor.",
-      "Me adapto bien a cada equipo: puedo sumarme a una tarea y acompañar el ritmo del grupo, o tomar la iniciativa y liderar cuando hace falta, organizando el trabajo y coordinando al resto para que el proyecto avance.",
-      "Busco sumarme a un estudio donde pueda seguir creciendo en programación y game design."
+      "Por eso me muevo entre la programación y el QA de mis proyectos: los programo, los testeo y analizo sus métricas para encontrar errores y balancear el juego. Trabajé en Unity y en Unreal, en 2D, en 3D y en realidad virtual, y uso cada proyecto para sumar algo nuevo, como el multijugador en red.",
+      "Me adapto bien a cada equipo: puedo sumarme a una tarea y acompañar el ritmo del grupo, o tomar la iniciativa y liderar cuando hace falta, organizando el trabajo y coordinando al resto para que el proyecto avance."
     ],
+    goals: {
+      title: "Objetivos profesionales",
+      text: "Todavía no tuve mi primera experiencia laboral, pero tengo muchas ganas de conseguirla, de aprender y de crecer como profesional. Le pongo pasión y dedicación a todo lo que hago, y me caracterizan el compromiso y la responsabilidad. Busco una oportunidad para empezar a cumplir mis objetivos y mis sueños, dando lo mejor de mí en programación, testing o control de calidad (QA)."
+    },
     learning: ["Shaders", "Netcode", "Optimización"],
     languages: ["Español · nativo", "Inglés · avanzado"],
     hobbies: []

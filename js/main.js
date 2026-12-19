@@ -235,12 +235,22 @@
     const title = byId('hero-title');
     title.setAttribute('aria-label', `Hola, soy ${p.name}`);
     title.replaceChildren(
-      h('span', { class: 'line line--hi', 'aria-hidden': 'true', style: '--n: 0' }, h('span', {}, 'Hola, soy')),
+      // La foto saluda al lado del "Hola, soy" y sube con su renglón
+      h('span', { class: 'line line--hi', 'aria-hidden': 'true', style: '--n: 0' }, h('span', {},
+        p.photo ? h('img', { class: 'hi__photo', src: p.photo, alt: '' }) : null,
+        'Hola, soy')),
       ...words.map((word, i) => h('span', {
         class: `line line--name${i > 0 && i === words.length - 1 ? ' line--indent' : ''}`,
         'aria-hidden': 'true',
         style: `--n: ${i + 1}`
       }, h('span', {}, word))));
+    // En pantallas anchas la foto va grande y redonda a la izquierda del título
+    // (en las angostas se ve la chica del renglón del saludo)
+    title.parentElement.querySelector('.hero-photo')?.remove();
+    if (p.photo) {
+      title.parentElement.prepend(h('div', { class: 'hero-photo' },
+        h('img', { src: p.photo, alt: `Foto de ${p.name}` })));
+    }
     byId('hero-lead').textContent = p.lead;
     byId('hero-role-wrap').setAttribute('aria-label', p.roles.join(', '));
     byId('hero-socials').replaceChildren(...socialLinks());
@@ -263,7 +273,7 @@
         p.status ? h('p', { class: 'status' }, h('span', { class: 'status__dot', 'aria-hidden': 'true' }), p.status) : null),
       h('div', { class: 'player-card__body' },
         h('div', { class: 'player-card__head' },
-          photoOrInitials('avatar'),
+          photoOrInitials('avatar', ''),
           h('div', {},
             h('p', { class: 'player-card__name' }, p.name),
             p.location ? h('p', { class: 'player-card__place' }, icon('pin'), p.location) : null)),
@@ -447,15 +457,21 @@
     const a = data.about;
     const blocks = [['Ahora aprendiendo', a.learning], ['Idiomas', a.languages], ['Fuera del código', a.hobbies]]
       .filter(([, list]) => list?.length);
-    byId('about').replaceChildren(
-      h('div', { class: 'reveal' }, photoOrInitials('about__photo', a.photo)),
+    // La foto ahora está arriba, en el saludo: sin foto, el texto ocupa todo el ancho
+    const about = byId('about');
+    about.classList.toggle('about--solo', !a.photo);
+    about.replaceChildren(...[
+      a.photo ? h('div', { class: 'reveal' }, photoOrInitials('about__photo', a.photo)) : null,
       h('div', { class: 'about__text' },
         a.paragraphs.map((text, i) => h('p', { class: 'reveal', style: `--i: ${i}` }, text)),
+        a.goals?.text ? h('div', { class: 'about__goals reveal' },
+          h('h3', {}, a.goals.title || 'Objetivos profesionales'),
+          h('p', {}, a.goals.text)) : null,
         blocks.length ? h('div', { class: 'about__blocks' }, blocks.map(([title, list], i) =>
           h('div', { class: 'about__block reveal', style: `--i: ${i}` },
             h('h3', {}, title),
             h('ul', { class: 'tags' }, list.map(x => h('li', {}, x)))))) : null)
-    );
+    ].filter(Boolean));
   }
 
   function renderContact() {

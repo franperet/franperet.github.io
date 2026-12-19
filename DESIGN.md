@@ -98,32 +98,32 @@ typography:
     fontSize: "0.8rem"
     letterSpacing: "0.1em"
   desk-ui:
-    fontFamily: "Tahoma, Segoe UI, Verdana, Geneva, sans-serif"
+    fontFamily: "Tahoma, Segoe UI, Verdana, Geneva, DejaVu Sans Condensed, sans-serif"
     fontSize: "12px"
     fontWeight: 400
     lineHeight: 1.4
   desk-small:
-    fontFamily: "Tahoma, Segoe UI, Verdana, Geneva, sans-serif"
+    fontFamily: "Tahoma, Segoe UI, Verdana, Geneva, DejaVu Sans Condensed, sans-serif"
     fontSize: "11px"
     fontWeight: 400
   desk-window-title:
-    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, sans-serif"
+    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, DejaVu Sans Condensed, sans-serif"
     fontSize: "13px"
     fontWeight: 700
     lineHeight: 1
     letterSpacing: "0.2px"
   desk-start:
-    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, sans-serif"
+    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, DejaVu Sans Condensed, sans-serif"
     fontSize: "18px"
     fontWeight: 700
     lineHeight: 1
   desk-menu-name:
-    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, sans-serif"
+    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, DejaVu Sans Condensed, sans-serif"
     fontSize: "15px"
     fontWeight: 700
     lineHeight: 1.2
   desk-screen:
-    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, sans-serif"
+    fontFamily: "Trebuchet MS, Tahoma, Segoe UI, DejaVu Sans Condensed, sans-serif"
     fontSize: "clamp(38px, 7vw, 68px)"
     fontWeight: 700
     lineHeight: 1
@@ -427,8 +427,9 @@ Placeholder art tints each project by its own `color` from the data file mixed 1
 
 ### Frame Type (desktop)
 
-**UI Font:** Tahoma (with Segoe UI, Verdana, Geneva, sans-serif).
-**Title Font:** Trebuchet MS (with Tahoma, Segoe UI, sans-serif).
+**UI Font:** Tahoma (with Segoe UI, Verdana, Geneva, DejaVu Sans Condensed, sans-serif).
+**Title Font:** Trebuchet MS (with Tahoma, Segoe UI, DejaVu Sans Condensed, sans-serif).
+**Fallback Font:** DejaVu Sans Condensed, self-hosted in 400 and 700 (`@font-face` with `local()` first, then `assets/fonts/dejavu-sans-condensed.woff2` and `-bold.woff2`, Latin-1 subsets of about 13 KB, `font-display: swap`; Bitstream Vera licence in `assets/fonts/DejaVu-LICENSE.txt`). It is downloaded only where none of the era families exists (Android, Linux); on Windows no font request is made. It is the frame's only web font.
 
 **Character:** The era's own system pairing, used as the world's native material: small, crisp Tahoma for every control, bold Trebuchet for anything that names a window or a moment.
 
@@ -441,7 +442,7 @@ Placeholder art tints each project by its own `color` from the data file mixed 1
 - **Small** (`desk-small`, 400, 11px): start-menu item descriptions and the header role line.
 
 #### Named Rules
-**The Native Type Rule.** Tahoma and Trebuchet belong to the frame only; Outfit belongs to the site only. Neither crosses the window edge.
+**The Native Type Rule.** Tahoma and Trebuchet (with the DejaVu Sans Condensed fallback) belong to the frame only; Outfit belongs to the site only. Neither crosses the window edge. New frame text uses the `--ui` or `--title` stack, never a bare family, so the fallback always applies.
 
 ### Site Type (portfolio.html)
 
@@ -685,7 +686,7 @@ A generated SVG gourd (120×160) drawn in Mist strokes with round caps: seven `p
 - **Do** keep the window open on arrival with nothing in front of it; every desktop icon, start-menu item and menu entry jumps the same page or opens the site's own modal.
 - **Do** use Selection Blue with white text for every hovered, focused or selected row and icon label in the frame; let glossy chrome brighten on hover instead.
 - **Do** light frame chrome from above: multi-stop vertical gradients with a white inset top line, 1px bevels, soft black drop shadows.
-- **Do** set frame UI in 12px Tahoma and titles in bold Trebuchet MS; keep Outfit inside the window.
+- **Do** set frame UI in 12px Tahoma and titles in bold Trebuchet MS through the `--ui` and `--title` stacks (DejaVu Sans Condensed fallback); keep Outfit inside the window.
 - **Do** draw new frame icons as original 48px SVG with gradient fills, a darker outline and a top sheen.
 - **Do** carry the FP mark (Night River + Sky) wherever the portfolio appears in the frame chrome.
 - **Do** keep the site dark only, on Night River, as the user decided.

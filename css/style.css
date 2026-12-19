@@ -631,7 +631,53 @@ kbd {
 }
 
 .intro__copy {
+  position: relative;
   transform-origin: 0 0;
+}
+
+/* La foto grande, redonda, en el espacio libre a la izquierda del título y centrada
+   a su altura. Su tamaño sale del lugar que queda entre el borde y el bloque de texto
+   (y del alto, para notebooks bajas). Solo en pantallas anchas. */
+.hero-photo {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .hero-photo {
+    --gap: clamp(28px, 3.5vw, 60px);
+    position: absolute;
+    top: 50%;
+    right: calc(100% + var(--gap));
+    display: block;
+    width: clamp(120px, min(50vw - var(--block) / 2 - var(--gap) - 28px, 38vh), 290px);
+    aspect-ratio: 1;
+    translate: 0 -50%;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    outline: 1px solid var(--line);
+    outline-offset: 10px;
+    background: var(--panel-2);
+    animation: photo-in 1.2s var(--ease-out) 200ms both;
+  }
+
+  .hero-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 30%;
+  }
+
+  .line--hi .hi__photo {
+    display: none;
+  }
+}
+
+@keyframes photo-in {
+  from {
+    opacity: 0;
+    scale: 0.92;
+  }
 }
 
 .intro__title {
@@ -667,6 +713,24 @@ kbd {
   margin-bottom: 0.2em;
   color: var(--text);
   font-size: clamp(1.4rem, min(2.4vw, 3.6vh), 2.1rem);
+}
+
+.line--hi > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+/* La foto, redonda y protagonista, al lado del saludo */
+.hi__photo {
+  flex: none;
+  width: 4.3em;
+  height: 4.3em;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel-2);
+  object-fit: cover;
+  object-position: 50% 30%;
 }
 
 .line--name {
@@ -1609,6 +1673,10 @@ kbd {
   align-items: start;
 }
 
+.about--solo {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .about__photo {
   aspect-ratio: 4 / 5;
   border-radius: 10px;
@@ -1630,6 +1698,12 @@ kbd {
   line-height: 1.4;
 }
 
+.about__goals {
+  margin-top: 18px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
 .about__blocks {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -1640,6 +1714,7 @@ kbd {
 }
 
 .about__block h3,
+.about__goals h3,
 .modal__main h4 {
   margin-bottom: 12px;
   color: var(--text-faint);
@@ -2536,11 +2611,11 @@ kbd {
   }
 }
 
-/* En ventanas angostas (celular, tablet o ventana achicada) el mate de la esquina
-   inferior caía sobre los botones de links, porque la ventana es más baja que la
-   pantalla. Adentro de la ventana va arriba, al lado del nombre. */
+/* En pantallas angostas (celular, tablet o la ventana achicada) el mate de la esquina
+   inferior caía sobre los botones de links. Va arriba, al lado del nombre, del lado
+   opuesto a la foto del saludo. */
 @media (max-width: 899px) {
-  html.in-window .intro__mate {
+  .intro__mate {
     top: calc(var(--header-h) + 28px);
     bottom: auto;
     right: 20px;
@@ -2548,7 +2623,7 @@ kbd {
 }
 
 @media (max-width: 560px) {
-  html.in-window .intro__mate {
+  .intro__mate {
     right: 14px;
     width: 64px;
   }

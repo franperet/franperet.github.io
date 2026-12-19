@@ -1,74 +1,1059 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-11T12:00:00Z",
+  "generatedAt": "2026-12-19T12:00:00Z",
   "title": "Design System: Francisco Peret — Portfolio",
   "extensions": {
     "colorMeta": {
-      "night-river": { "role": "neutral", "displayName": "Night River", "canonical": "oklch(20.8% 0.036 258)", "tonalRamp": ["#060b15", "#1d2632", "#384352", "#556275", "#768397", "#99a6b9", "#bfcadb", "#e5efff"] },
-      "night-river-alt": { "role": "neutral", "displayName": "Night River Alt", "canonical": "oklch(22.5% 0.042 258)", "tonalRamp": ["#050b16", "#1b2634", "#364355", "#536278", "#74839a", "#98a6bc", "#bdcade", "#e4f0ff"] },
-      "night-river-deep": { "role": "neutral", "displayName": "Night River Deep", "canonical": "oklch(18.1% 0.030 257)", "tonalRamp": ["#060b13", "#1e2630", "#394350", "#576272", "#788394", "#9ba6b5", "#c0cad8", "#e6effc"] },
-      "panel": { "role": "neutral", "displayName": "Panel", "canonical": "oklch(24.7% 0.053 263)", "tonalRamp": ["#040b1a", "#1b2538", "#35425a", "#52617e", "#7283a1", "#96a6c2", "#bccae4", "#e2efff"] },
-      "panel-raised": { "role": "neutral", "displayName": "Panel Raised", "canonical": "oklch(25.4% 0.034 258)", "tonalRamp": ["#060b14", "#1d2632", "#384352", "#566274", "#768396", "#9aa6b8", "#bfcada", "#e5effe"] },
-      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "oklch(35.1% 0.062 259)", "tonalRamp": ["#020b1c", "#17253c", "#30435e", "#4d6283", "#6d84a6", "#91a6c7", "#b7cbe8", "#def0ff"] },
-      "hairline-hover": { "role": "neutral", "displayName": "Hairline Hover", "canonical": "oklch(45.2% 0.080 259)", "tonalRamp": ["#010a20", "#122542", "#2b4266", "#47628c", "#6783b0", "#8ca6d0", "#b2cbf1", "#daf0ff"] },
-      "mist-text": { "role": "neutral", "displayName": "Mist Text", "canonical": "oklch(86.2% 0.030 256)", "tonalRamp": ["#060b13", "#1e2630", "#394350", "#576272", "#778394", "#9ba6b6", "#c0cad8", "#e6effc"] },
-      "moon-text": { "role": "neutral", "displayName": "Moon Text", "canonical": "oklch(96.2% 0.013 256)", "tonalRamp": ["#090b0f", "#22252a", "#3e4248", "#5d6268", "#7e838a", "#a1a5ac", "#c5c9cf", "#ebeff4"] },
-      "muted-text": { "role": "neutral", "displayName": "Muted Text", "canonical": "oklch(71.4% 0.030 257)", "tonalRamp": ["#060b13", "#1e2630", "#394350", "#576272", "#788394", "#9ba6b5", "#c0cad8", "#e6effc"] },
-      "faint-text": { "role": "neutral", "displayName": "Faint Text", "canonical": "oklch(62.9% 0.031 257)", "tonalRamp": ["#060b14", "#1e2630", "#394350", "#576272", "#778394", "#9ba6b6", "#c0cad9", "#e6effc"] },
-      "sky-link": { "role": "primary", "displayName": "Sky Link", "canonical": "oklch(75.7% 0.106 253)", "tonalRamp": ["#000927", "#01254a", "#1a4370", "#346399", "#5585bd", "#7ca9dc", "#a5cdfc", "#cef2ff"] },
-      "sky-link-strong": { "role": "primary", "displayName": "Sky Link Strong", "canonical": "oklch(83.7% 0.071 253)", "tonalRamp": ["#000b1e", "#10263e", "#2a4461", "#456487", "#6585aa", "#8aa8ca", "#b1cceb", "#d9f1ff"] },
-      "sky-line": { "role": "primary", "displayName": "Sky Line", "canonical": "rgb(127 180 242 / 0.5)", "tonalRamp": ["#000927", "#01254a", "#1a4370", "#346399", "#5585bd", "#7ca9dc", "#a5cdfc", "#cef2ff"] },
-      "ember-gold": { "role": "tertiary", "displayName": "Ember Gold", "canonical": "oklch(81.7% 0.140 80)", "tonalRamp": ["#1d0200", "#3e1b00", "#623700", "#885600", "#ab7700", "#cc9c44", "#edc278", "#ffe9a8"] },
-      "online-green": { "role": "tertiary", "displayName": "Online Green", "canonical": "oklch(79.1% 0.141 159)", "tonalRamp": ["#001400", "#003310", "#005429", "#007744", "#159a65", "#59bc8a", "#8adfb1", "#b9ffd9"] }
+      "night-river": {
+        "role": "neutral",
+        "displayName": "Night River",
+        "canonical": "oklch(20.8% 0.036 258)",
+        "tonalRamp": [
+          "#060b15",
+          "#1d2632",
+          "#384352",
+          "#556275",
+          "#768397",
+          "#99a6b9",
+          "#bfcadb",
+          "#e5efff"
+        ]
+      },
+      "night-river-alt": {
+        "role": "neutral",
+        "displayName": "Night River Alt",
+        "canonical": "oklch(22.5% 0.042 258)",
+        "tonalRamp": [
+          "#050b16",
+          "#1b2634",
+          "#364355",
+          "#536278",
+          "#74839a",
+          "#98a6bc",
+          "#bdcade",
+          "#e4f0ff"
+        ]
+      },
+      "night-river-deep": {
+        "role": "neutral",
+        "displayName": "Night River Deep",
+        "canonical": "oklch(18.1% 0.030 257)",
+        "tonalRamp": [
+          "#060b13",
+          "#1e2630",
+          "#394350",
+          "#576272",
+          "#788394",
+          "#9ba6b5",
+          "#c0cad8",
+          "#e6effc"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "oklch(24.7% 0.053 263)",
+        "tonalRamp": [
+          "#040b1a",
+          "#1b2538",
+          "#35425a",
+          "#52617e",
+          "#7283a1",
+          "#96a6c2",
+          "#bccae4",
+          "#e2efff"
+        ]
+      },
+      "panel-raised": {
+        "role": "neutral",
+        "displayName": "Panel Raised",
+        "canonical": "oklch(25.4% 0.034 258)",
+        "tonalRamp": [
+          "#060b14",
+          "#1d2632",
+          "#384352",
+          "#566274",
+          "#768396",
+          "#9aa6b8",
+          "#bfcada",
+          "#e5effe"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(35.1% 0.062 259)",
+        "tonalRamp": [
+          "#020b1c",
+          "#17253c",
+          "#30435e",
+          "#4d6283",
+          "#6d84a6",
+          "#91a6c7",
+          "#b7cbe8",
+          "#def0ff"
+        ]
+      },
+      "hairline-hover": {
+        "role": "neutral",
+        "displayName": "Hairline Hover",
+        "canonical": "oklch(45.2% 0.080 259)",
+        "tonalRamp": [
+          "#010a20",
+          "#122542",
+          "#2b4266",
+          "#47628c",
+          "#6783b0",
+          "#8ca6d0",
+          "#b2cbf1",
+          "#daf0ff"
+        ]
+      },
+      "mist-text": {
+        "role": "neutral",
+        "displayName": "Mist Text",
+        "canonical": "oklch(86.2% 0.030 256)",
+        "tonalRamp": [
+          "#060b13",
+          "#1e2630",
+          "#394350",
+          "#576272",
+          "#778394",
+          "#9ba6b6",
+          "#c0cad8",
+          "#e6effc"
+        ]
+      },
+      "moon-text": {
+        "role": "neutral",
+        "displayName": "Moon Text",
+        "canonical": "oklch(96.2% 0.013 256)",
+        "tonalRamp": [
+          "#090b0f",
+          "#22252a",
+          "#3e4248",
+          "#5d6268",
+          "#7e838a",
+          "#a1a5ac",
+          "#c5c9cf",
+          "#ebeff4"
+        ]
+      },
+      "muted-text": {
+        "role": "neutral",
+        "displayName": "Muted Text",
+        "canonical": "oklch(71.4% 0.030 257)",
+        "tonalRamp": [
+          "#060b13",
+          "#1e2630",
+          "#394350",
+          "#576272",
+          "#788394",
+          "#9ba6b5",
+          "#c0cad8",
+          "#e6effc"
+        ]
+      },
+      "faint-text": {
+        "role": "neutral",
+        "displayName": "Faint Text",
+        "canonical": "oklch(62.9% 0.031 257)",
+        "tonalRamp": [
+          "#060b14",
+          "#1e2630",
+          "#394350",
+          "#576272",
+          "#778394",
+          "#9ba6b6",
+          "#c0cad9",
+          "#e6effc"
+        ]
+      },
+      "sky-link": {
+        "role": "primary",
+        "displayName": "Sky Link",
+        "canonical": "oklch(75.7% 0.106 253)",
+        "tonalRamp": [
+          "#000927",
+          "#01254a",
+          "#1a4370",
+          "#346399",
+          "#5585bd",
+          "#7ca9dc",
+          "#a5cdfc",
+          "#cef2ff"
+        ]
+      },
+      "sky-link-strong": {
+        "role": "primary",
+        "displayName": "Sky Link Strong",
+        "canonical": "oklch(83.7% 0.071 253)",
+        "tonalRamp": [
+          "#000b1e",
+          "#10263e",
+          "#2a4461",
+          "#456487",
+          "#6585aa",
+          "#8aa8ca",
+          "#b1cceb",
+          "#d9f1ff"
+        ]
+      },
+      "sky-line": {
+        "role": "primary",
+        "displayName": "Sky Line",
+        "canonical": "rgb(127 180 242 / 0.5)",
+        "tonalRamp": [
+          "#000927",
+          "#01254a",
+          "#1a4370",
+          "#346399",
+          "#5585bd",
+          "#7ca9dc",
+          "#a5cdfc",
+          "#cef2ff"
+        ]
+      },
+      "ember-gold": {
+        "role": "tertiary",
+        "displayName": "Ember Gold",
+        "canonical": "oklch(81.7% 0.140 80)",
+        "tonalRamp": [
+          "#1d0200",
+          "#3e1b00",
+          "#623700",
+          "#885600",
+          "#ab7700",
+          "#cc9c44",
+          "#edc278",
+          "#ffe9a8"
+        ]
+      },
+      "online-green": {
+        "role": "tertiary",
+        "displayName": "Online Green",
+        "canonical": "oklch(79.1% 0.141 159)",
+        "tonalRamp": [
+          "#001400",
+          "#003310",
+          "#005429",
+          "#007744",
+          "#159a65",
+          "#59bc8a",
+          "#8adfb1",
+          "#b9ffd9"
+        ]
+      },
+      "desk-select": {
+        "role": "primary",
+        "displayName": "Selection Blue",
+        "canonical": "oklch(53.5% 0.154 259)",
+        "tonalRamp": [
+          "#000925",
+          "#002156",
+          "#003b90",
+          "#245db7",
+          "#4680dd",
+          "#6da5fe",
+          "#aacbfe",
+          "#e6effe"
+        ]
+      },
+      "desk-frame": {
+        "role": "primary",
+        "displayName": "Frame Blue",
+        "canonical": "oklch(48.5% 0.216 262)",
+        "tonalRamp": [
+          "#00072a",
+          "#001c61",
+          "#01349e",
+          "#0e52d9",
+          "#3578ff",
+          "#73a3ff",
+          "#adcafe",
+          "#e7effe"
+        ]
+      },
+      "desk-frame-dark": {
+        "role": "primary",
+        "displayName": "Frame Dark",
+        "canonical": "oklch(37.1% 0.183 264)",
+        "tonalRamp": [
+          "#000036",
+          "#01007b",
+          "#0c32a1",
+          "#2a56c7",
+          "#497aee",
+          "#77a2fe",
+          "#afc9ff",
+          "#e7effe"
+        ]
+      },
+      "desk-title-blue": {
+        "role": "primary",
+        "displayName": "Title Blue",
+        "canonical": "oklch(50.4% 0.230 262)",
+        "tonalRamp": [
+          "#000729",
+          "#001d5f",
+          "#00369c",
+          "#0050de",
+          "#3378fe",
+          "#72a3ff",
+          "#adcafe",
+          "#e6efff"
+        ]
+      },
+      "desk-inactive": {
+        "role": "primary",
+        "displayName": "Inactive Blue",
+        "canonical": "oklch(70.2% 0.110 266)",
+        "tonalRamp": [
+          "#010035",
+          "#0b1e5a",
+          "#253d7c",
+          "#435ea0",
+          "#6380c5",
+          "#84a3eb",
+          "#b0c9ff",
+          "#e7effe"
+        ]
+      },
+      "desk-taskbar": {
+        "role": "secondary",
+        "displayName": "Taskbar Blue",
+        "canonical": "oklch(52.3% 0.201 263)",
+        "tonalRamp": [
+          "#00062b",
+          "#001b63",
+          "#0032a3",
+          "#1b54d1",
+          "#3d79f8",
+          "#74a3fe",
+          "#adcaff",
+          "#e6effe"
+        ]
+      },
+      "desk-tray": {
+        "role": "secondary",
+        "displayName": "Tray Blue",
+        "canonical": "oklch(63.3% 0.163 247)",
+        "tonalRamp": [
+          "#000c1b",
+          "#012744",
+          "#024573",
+          "#0565a6",
+          "#0087dc",
+          "#48abff",
+          "#9dcffe",
+          "#e2f1ff"
+        ]
+      },
+      "desk-start-green": {
+        "role": "secondary",
+        "displayName": "Start Green",
+        "canonical": "oklch(60.2% 0.161 143)",
+        "tonalRamp": [
+          "#001000",
+          "#002f02",
+          "#015106",
+          "#057610",
+          "#3a9a3a",
+          "#60be5e",
+          "#85e481",
+          "#ccffc8"
+        ]
+      },
+      "desk-close-red": {
+        "role": "secondary",
+        "displayName": "Close Red",
+        "canonical": "oklch(59.7% 0.185 36)",
+        "tonalRamp": [
+          "#1c0200",
+          "#470d00",
+          "#771d00",
+          "#ab2f02",
+          "#da4c23",
+          "#fe7651",
+          "#ffb49f",
+          "#fee9e3"
+        ]
+      },
+      "desk-face": {
+        "role": "neutral",
+        "displayName": "Face Beige",
+        "canonical": "oklch(93.2% 0.023 99)",
+        "tonalRamp": [
+          "#0e0b02",
+          "#282518",
+          "#454235",
+          "#646253",
+          "#868373",
+          "#a8a696",
+          "#cdcab9",
+          "#f2efde"
+        ]
+      },
+      "desk-face-line": {
+        "role": "neutral",
+        "displayName": "Face Line",
+        "canonical": "oklch(73.1% 0.022 95)",
+        "tonalRamp": [
+          "#0e0b03",
+          "#282519",
+          "#464235",
+          "#656154",
+          "#868274",
+          "#a9a596",
+          "#cdc9ba",
+          "#f3efdf"
+        ]
+      },
+      "desk-button-ink": {
+        "role": "neutral",
+        "displayName": "Button Ink",
+        "canonical": "oklch(35.7% 0.111 253)",
+        "tonalRamp": [
+          "#000b1e",
+          "#01254b",
+          "#08427b",
+          "#2e639e",
+          "#5085c3",
+          "#72a9e9",
+          "#a3cdff",
+          "#e4f0fe"
+        ]
+      },
+      "desk-button-hover": {
+        "role": "tertiary",
+        "displayName": "Button Amber",
+        "canonical": "oklch(81.4% 0.144 78)",
+        "tonalRamp": [
+          "#120900",
+          "#332101",
+          "#593c02",
+          "#815803",
+          "#ab7704",
+          "#d6981d",
+          "#fdbc4e",
+          "#feecd0"
+        ]
+      },
+      "desk-start-places": {
+        "role": "neutral",
+        "displayName": "Places Blue",
+        "canonical": "oklch(91.5% 0.035 252)",
+        "tonalRamp": [
+          "#020c19",
+          "#192636",
+          "#354354",
+          "#536375",
+          "#748497",
+          "#96a7bb",
+          "#bacbe0",
+          "#e4f0fe"
+        ]
+      },
+      "desk-start-places-line": {
+        "role": "neutral",
+        "displayName": "Places Line",
+        "canonical": "oklch(78.7% 0.082 254)",
+        "tonalRamp": [
+          "#000b1f",
+          "#01254b",
+          "#20436d",
+          "#3f638f",
+          "#5f85b3",
+          "#81a8d8",
+          "#a4cdfe",
+          "#e4f0fe"
+        ]
+      },
+      "desk-start-places-ink": {
+        "role": "neutral",
+        "displayName": "Places Ink",
+        "canonical": "oklch(29.5% 0.126 264)",
+        "tonalRamp": [
+          "#000036",
+          "#041b61",
+          "#1e3c84",
+          "#3c5da8",
+          "#5b80ce",
+          "#7da3f4",
+          "#afc9fe",
+          "#e7effe"
+        ]
+      },
+      "desk-band-orange": {
+        "role": "tertiary",
+        "displayName": "Band Orange",
+        "canonical": "oklch(78.2% 0.128 59)",
+        "tonalRamp": [
+          "#160700",
+          "#3a1c00",
+          "#633402",
+          "#904e01",
+          "#b96d24",
+          "#df904b",
+          "#feb87f",
+          "#feeadb"
+        ]
+      },
+      "desk-balloon": {
+        "role": "neutral",
+        "displayName": "Balloon Cream",
+        "canonical": "oklch(99.2% 0.039 107)",
+        "tonalRamp": [
+          "#0d0c00",
+          "#27260f",
+          "#44442b",
+          "#636349",
+          "#858469",
+          "#a7a78b",
+          "#cbcbaf",
+          "#f1f1d3"
+        ]
+      },
+      "desk-link": {
+        "role": "neutral",
+        "displayName": "Balloon Link",
+        "canonical": "oklch(44.9% 0.202 263)",
+        "tonalRamp": [
+          "#00062b",
+          "#001b62",
+          "#0033a1",
+          "#1a54d1",
+          "#3c79f9",
+          "#74a3ff",
+          "#aecafe",
+          "#e6efff"
+        ]
+      },
+      "desk-status-green": {
+        "role": "tertiary",
+        "displayName": "Status Green",
+        "canonical": "oklch(72.5% 0.186 148)",
+        "tonalRamp": [
+          "#001002",
+          "#002f0c",
+          "#02511b",
+          "#02762b",
+          "#019d3b",
+          "#3bc35b",
+          "#66e97f",
+          "#c9ffce"
+        ]
+      },
+      "desk-sky": {
+        "role": "neutral",
+        "displayName": "Wallpaper Sky",
+        "canonical": "oklch(60.4% 0.162 257)",
+        "tonalRamp": [
+          "#000a22",
+          "#002252",
+          "#013e88",
+          "#155eba",
+          "#3c81e1",
+          "#67a6ff",
+          "#a8cbff",
+          "#e5efff"
+        ]
+      },
+      "desk-hill": {
+        "role": "neutral",
+        "displayName": "Wallpaper Hill",
+        "canonical": "oklch(68.3% 0.182 136)",
+        "tonalRamp": [
+          "#030f00",
+          "#102d00",
+          "#214f00",
+          "#347300",
+          "#489901",
+          "#6bbe3d",
+          "#8fe365",
+          "#cfffbb"
+        ]
+      },
+      "desk-shutdown": {
+        "role": "neutral",
+        "displayName": "Shutdown Navy",
+        "canonical": "oklch(32.9% 0.174 263)",
+        "tonalRamp": [
+          "#000036",
+          "#001867",
+          "#0a349c",
+          "#2a58c2",
+          "#497ce9",
+          "#75a2ff",
+          "#aec9fe",
+          "#e7effe"
+        ]
+      },
+      "desk-welcome": {
+        "role": "neutral",
+        "displayName": "Welcome Blue",
+        "canonical": "oklch(61.1% 0.148 266)",
+        "tonalRamp": [
+          "#010035",
+          "#07136b",
+          "#1d388f",
+          "#3a5ab4",
+          "#597ddb",
+          "#7ca1fe",
+          "#b1c9ff",
+          "#e7effe"
+        ]
+      },
+      "desk-ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(0.0% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "desk-paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(100.0% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "desk-subtext": {
+        "role": "neutral",
+        "displayName": "Subtext Grey",
+        "canonical": "oklch(48.5% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Hero name in masked lines (last line indented 1.5em); Contacto heading at clamp(3rem, 8vw, 6rem)." },
-      "headline": { "displayName": "Headline", "purpose": "Left-aligned section headings followed by a rule to a diamond." },
-      "subhead": { "displayName": "Subhead", "purpose": "Timeline entries; clusters the about opening line and modal title." },
-      "role": { "displayName": "Role", "purpose": "Typed hero role in Sky behind a hairline lead-in; HUD prompt at 1.05rem." },
-      "title": { "displayName": "Title", "purpose": "Project card titles in Moon; Ficha name; skill names." },
-      "lead": { "displayName": "Lead", "purpose": "Hero lead, section sub-lines, Contacto line." },
-      "body": { "displayName": "Body", "purpose": "Running copy." },
-      "meta": { "displayName": "Meta", "purpose": "Card context lines, genre lists, hints, footer, status line." },
-      "label": { "displayName": "Label", "purpose": "Uppercase field names inside components and the hero scroll cue." },
-      "mono": { "displayName": "Mono", "purpose": "Keyboard keys only." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name in masked lines (last line indented 1.5em); Contacto heading at clamp(3rem, 8vw, 6rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Left-aligned section headings followed by a rule to a diamond."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Timeline entries; clusters the about opening line and modal title."
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "Typed hero role in Sky behind a hairline lead-in; HUD prompt at 1.05rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project card titles in Moon; Ficha name; skill names."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero lead, section sub-lines, Contacto line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Card context lines, genre lists, hints, footer, status line."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase field names inside components and the hero scroll cue."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Keyboard keys only."
+      },
+      "desk-ui": {
+        "displayName": "Desk UI",
+        "purpose": "Frame: menus, items, status bar, task button, icon labels, dialogs, balloon, clock (tabular figures). Stack --ui."
+      },
+      "desk-small": {
+        "displayName": "Desk Small",
+        "purpose": "Frame: start-menu item descriptions and the header role line."
+      },
+      "desk-window-title": {
+        "displayName": "Window Title",
+        "purpose": "Frame: title bars, white with a #0b2a8f 1px text shadow. Stack --title."
+      },
+      "desk-start": {
+        "displayName": "Start",
+        "purpose": "Frame: the italic 'inicio' label on the start button (20px on touch layouts)."
+      },
+      "desk-menu-name": {
+        "displayName": "Menu Name",
+        "purpose": "Frame: the name in the start-menu header."
+      },
+      "desk-screen": {
+        "displayName": "Screen",
+        "purpose": "Frame: the italic 'bienvenido' word on the welcome screen."
+      }
     },
     "shadows": [
-      { "name": "dealt-card", "value": "0 40px 80px -40px rgb(0 0 0 / 0.85)", "purpose": "The Ficha, lifted off the sea." },
-      { "name": "card-hover", "value": "0 34px 64px -34px rgb(0 0 0 / 0.85)", "purpose": "Project cards while tilted under the cursor." },
-      { "name": "dialog", "value": "0 40px 80px -24px rgb(0 0 0 / 0.75)", "purpose": "Project modal, over a rgb(6 12 22 / 0.8) backdrop." },
-      { "name": "toast", "value": "0 18px 40px -18px rgb(0 0 0 / 0.8)", "purpose": "Toast notice." },
-      { "name": "menu-drop", "value": "0 24px 40px -24px rgb(0 0 0 / 0.6)", "purpose": "Mobile nav dropdown." },
-      { "name": "play-button", "value": "0 12px 30px -8px rgb(0 0 0 / 0.6)", "purpose": "Round video-facade play button." },
-      { "name": "card-glare", "value": "radial-gradient(420px circle at var(--gx) var(--gy), rgb(169 205 247 / 0.32), rgb(127 180 242 / 0.08) 40%, transparent 60%); mix-blend-mode: screen", "purpose": "Cursor-following glare on project cards and the Ficha, hover only." },
-      { "name": "cursor-light", "value": "radial-gradient(closest-side, rgb(127 180 242 / 0.3), rgb(127 180 242 / 0.1) 42%, transparent) 820px; mix-blend-mode: screen", "purpose": "Contacto light over the wave layers; the hero sea draws its own canvas equivalent (440px halo at 0.15 plus a 300px stroke-brightening gradient)." },
-      { "name": "header-scrim", "value": "background rgb(13 24 40 / 0.86); backdrop-filter blur(12px)", "purpose": "Scrolled header and open mobile menu; the only glass surface." },
-      { "name": "hero-scrim", "value": "linear-gradient(90deg, rgb(13 24 40 / 0.72), rgb(13 24 40 / 0.4) 36%, transparent 62%)", "purpose": "Keeps the left text column readable over the sea." }
+      {
+        "name": "dealt-card",
+        "value": "0 40px 80px -40px rgb(0 0 0 / 0.85)",
+        "purpose": "The Ficha, lifted off the sea."
+      },
+      {
+        "name": "card-hover",
+        "value": "0 34px 64px -34px rgb(0 0 0 / 0.85)",
+        "purpose": "Project cards while tilted under the cursor."
+      },
+      {
+        "name": "dialog",
+        "value": "0 40px 80px -24px rgb(0 0 0 / 0.75)",
+        "purpose": "Project modal, over a rgb(6 12 22 / 0.8) backdrop."
+      },
+      {
+        "name": "toast",
+        "value": "0 18px 40px -18px rgb(0 0 0 / 0.8)",
+        "purpose": "Toast notice."
+      },
+      {
+        "name": "menu-drop",
+        "value": "0 24px 40px -24px rgb(0 0 0 / 0.6)",
+        "purpose": "Mobile nav dropdown."
+      },
+      {
+        "name": "play-button",
+        "value": "0 12px 30px -8px rgb(0 0 0 / 0.6)",
+        "purpose": "Round video-facade play button."
+      },
+      {
+        "name": "card-glare",
+        "value": "radial-gradient(420px circle at var(--gx) var(--gy), rgb(169 205 247 / 0.32), rgb(127 180 242 / 0.08) 40%, transparent 60%); mix-blend-mode: screen",
+        "purpose": "Cursor-following glare on project cards and the Ficha, hover only."
+      },
+      {
+        "name": "cursor-light",
+        "value": "radial-gradient(closest-side, rgb(127 180 242 / 0.3), rgb(127 180 242 / 0.1) 42%, transparent) 820px; mix-blend-mode: screen",
+        "purpose": "Contacto light over the wave layers; the hero sea draws its own canvas equivalent (440px halo at 0.15 plus a 300px stroke-brightening gradient)."
+      },
+      {
+        "name": "header-scrim",
+        "value": "background rgb(13 24 40 / 0.86); backdrop-filter blur(12px)",
+        "purpose": "Scrolled header and open mobile menu; the only glass surface."
+      },
+      {
+        "name": "hero-scrim",
+        "value": "linear-gradient(90deg, rgb(13 24 40 / 0.72), rgb(13 24 40 / 0.4) 36%, transparent 62%)",
+        "purpose": "Keeps the left text column readable over the sea."
+      },
+      {
+        "name": "desk-window",
+        "value": "0 0 0 1px #0a2f9e, 4px 8px 26px -6px rgb(0 0 0 / 0.45)",
+        "purpose": "Frame: the open window; inactive 0 0 0 1px #5e7cc6, 4px 8px 26px -10px rgb(0 0 0 / 0.35); none when maximised."
+      },
+      {
+        "name": "desk-start-menu",
+        "value": "2px -2px 8px rgb(0 0 0 / 0.45)",
+        "purpose": "Frame: start menu."
+      },
+      {
+        "name": "desk-menu-drop",
+        "value": "2px 2px 3px rgb(0 0 0 / 0.35)",
+        "purpose": "Frame: menu-bar dropdowns; the games flyout uses 2px 2px 5px rgb(0 0 0 / 0.45)."
+      },
+      {
+        "name": "desk-balloon",
+        "value": "3px 3px 6px rgb(0 0 0 / 0.3)",
+        "purpose": "Frame: tray balloon."
+      },
+      {
+        "name": "desk-shutdown",
+        "value": "4px 6px 20px rgb(0 0 0 / 0.5)",
+        "purpose": "Frame: shut-down dialog."
+      },
+      {
+        "name": "desk-start-button",
+        "value": "inset -2px -1px 3px rgb(0 0 0 / 0.25), inset 0 1px 0 rgb(255 255 255 / 0.35), 2px 0 3px -1px rgb(0 0 0 / 0.45)",
+        "purpose": "Frame: start button at rest; pressed inset 1px 2px 4px rgb(0 0 0 / 0.45)."
+      },
+      {
+        "name": "desk-sheen",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.35)",
+        "purpose": "Frame: white top highlight on title bars and the start button."
+      },
+      {
+        "name": "desk-icon-lift",
+        "value": "filter: drop-shadow(1px 2px 1px rgb(0 0 0 / 0.35)); label text-shadow 1px 1px 1px #000, 0 0 3px rgb(0 0 0 / 0.55)",
+        "purpose": "Frame: desktop icons on the wallpaper."
+      },
+      {
+        "name": "desk-dim",
+        "value": "filter: grayscale(1) brightness(0.85), 1.4s ease",
+        "purpose": "Frame: desktop and taskbar behind the shut-down dialog."
+      }
     ],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "Entrances, reveals, hovers, press feedback." },
-      { "name": "ease-in-out", "value": "cubic-bezier(0.77, 0, 0.175, 1)", "purpose": "Draws and wipes: sea-in, mate lines, cover wipe, tab indicator, scroll cue." },
-      { "name": "press", "value": "scale(0.97), 160ms ease-out", "purpose": "Every pressable; chips 0.96; icon squares 0.94-0.95." },
-      { "name": "masked-line", "value": "translate 0 108% to 0, 1.15s ease-out, 200ms + 120ms per line", "purpose": "Hero title lines; section headings slide 110% over 1.1s on reveal." },
-      { "name": "reveal", "value": "opacity + translate 0 24px + blur 6px, 0.9s ease-out, 80ms stagger", "purpose": "IntersectionObserver reveal at 12% visibility, once. Cards rise 48px without blur." },
-      { "name": "cover-wipe", "value": "clip-path inset(100% 0 0) to inset(0), 1.1s ease-in-out", "purpose": "Project cover reveal." },
-      { "name": "tilt-sink", "value": "perspective(1000px) rotateX/rotateY up to 5deg (Ficha 6deg), translateZ(-18px) (Ficha -10px), spring 0.12 per frame", "purpose": "Cards and Ficha tilt toward the cursor and sink; fine pointer and motion allowed only." },
-      { "name": "intro-scrub", "value": "260vh, sticky stage; sea tilt 0-0.62; title lift 0-0.45, fade 0.22-0.42; extras 0.16-0.34; HUD prompt 0.24-0.32; mate settle 0.10-0.70; Ficha dealt 0.28-0.70 (visible 0.32-0.46); stat rows from 0.50, 0.05 apart; cue out 0-0.06", "purpose": "Pinned intro on screens at least 900x620 with motion allowed." },
-      { "name": "sea", "value": "canvas, plane 1.9x height, 72 + 30 rows, rotate 0-62deg about a 42% horizon, depth 1100, fog s^1.3, drift 0.0144 / -0.009 px per ms", "purpose": "Hero sea; paused offscreen, on hidden tabs and under reduced motion." },
-      { "name": "mate-draw", "value": "stroke-dashoffset 1.01 to 0, 1.5s ease-in-out, 140ms per line; fill fade 0.9s at 1.5s; steam 4.2s loop; bob 7s", "purpose": "Hero mate on load; Contacto mate on reveal." },
-      { "name": "wave-drift", "value": "translateX(-50%), linear infinite, 95-140s per layer", "purpose": "Contacto wave layers; paused offscreen." },
-      { "name": "typing", "value": "75ms per letter, 35ms delete, 1.9s hold, 0.4s gap", "purpose": "Hero role; frozen whole while the pinned intro is scrubbed." },
-      { "name": "scroll-linked", "value": "animation-timeline scroll(root) / view(), behind @supports and reduced-motion no-preference", "purpose": "Header progress, section rule draw (entry 30% to cover 42%), cover parallax (-5% to 5% at scale 1.12), Contacto tide." },
-      { "name": "modal", "value": "in 0.3s translateY 16px + scale 0.97; out 0.2s translateY 8px + scale 0.98", "purpose": "Project dialog." },
-      { "name": "reduced-motion", "value": "durations 0.01ms, one iteration; reveals shown; no pin; sea drawn once; no tilt, glare-follow or cursor light; no typing; no burst", "purpose": "prefers-reduced-motion: reduce." }
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Entrances, reveals, hovers, press feedback."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Draws and wipes: sea-in, mate lines, cover wipe, tab indicator, scroll cue."
+      },
+      {
+        "name": "press",
+        "value": "scale(0.97), 160ms ease-out",
+        "purpose": "Every pressable; chips 0.96; icon squares 0.94-0.95."
+      },
+      {
+        "name": "masked-line",
+        "value": "translate 0 108% to 0, 1.15s ease-out, 200ms + 120ms per line",
+        "purpose": "Hero title lines; section headings slide 110% over 1.1s on reveal."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity + translate 0 24px + blur 6px, 0.9s ease-out, 80ms stagger",
+        "purpose": "IntersectionObserver reveal at 12% visibility, once. Cards rise 48px without blur."
+      },
+      {
+        "name": "cover-wipe",
+        "value": "clip-path inset(100% 0 0) to inset(0), 1.1s ease-in-out",
+        "purpose": "Project cover reveal."
+      },
+      {
+        "name": "tilt-sink",
+        "value": "perspective(1000px) rotateX/rotateY up to 5deg (Ficha 6deg), translateZ(-18px) (Ficha -10px), spring 0.12 per frame",
+        "purpose": "Cards and Ficha tilt toward the cursor and sink; fine pointer and motion allowed only."
+      },
+      {
+        "name": "intro-scrub",
+        "value": "260vh, sticky stage; sea tilt 0-0.62; title lift 0-0.45, fade 0.22-0.42; extras 0.16-0.34; HUD prompt 0.24-0.32; mate settle 0.10-0.70; Ficha dealt 0.28-0.70 (visible 0.32-0.46); stat rows from 0.50, 0.05 apart; cue out 0-0.06",
+        "purpose": "Pinned intro on screens at least 900x620 with motion allowed."
+      },
+      {
+        "name": "sea",
+        "value": "canvas, plane 1.9x height, 72 + 30 rows, rotate 0-62deg about a 42% horizon, depth 1100, fog s^1.3, drift 0.0144 / -0.009 px per ms",
+        "purpose": "Hero sea; paused offscreen, on hidden tabs and under reduced motion."
+      },
+      {
+        "name": "mate-draw",
+        "value": "stroke-dashoffset 1.01 to 0, 1.5s ease-in-out, 140ms per line; fill fade 0.9s at 1.5s; steam 4.2s loop; bob 7s",
+        "purpose": "Hero mate on load; Contacto mate on reveal."
+      },
+      {
+        "name": "wave-drift",
+        "value": "translateX(-50%), linear infinite, 95-140s per layer",
+        "purpose": "Contacto wave layers; paused offscreen."
+      },
+      {
+        "name": "typing",
+        "value": "75ms per letter, 35ms delete, 1.9s hold, 0.4s gap",
+        "purpose": "Hero role; frozen whole while the pinned intro is scrubbed."
+      },
+      {
+        "name": "scroll-linked",
+        "value": "animation-timeline scroll(root) / view(), behind @supports and reduced-motion no-preference",
+        "purpose": "Header progress, section rule draw (entry 30% to cover 42%), cover parallax (-5% to 5% at scale 1.12), Contacto tide."
+      },
+      {
+        "name": "modal",
+        "value": "in 0.3s translateY 16px + scale 0.97; out 0.2s translateY 8px + scale 0.98",
+        "purpose": "Project dialog."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "durations 0.01ms, one iteration; reveals shown; no pin; sea drawn once; no tilt, glare-follow or cursor light; no typing; no burst",
+        "purpose": "prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "desk-arrival",
+        "value": "window shown with no animation (from: 'none'); no balloon, no splash",
+        "purpose": "Frame: the window is open at first paint."
+      },
+      {
+        "name": "desk-open",
+        "value": "opacity 0 + scale(.97) to none, 260ms cubic-bezier(.2,.8,.3,1); from the task button 240ms, same curve",
+        "purpose": "Frame: reopening or restoring the window."
+      },
+      {
+        "name": "desk-minimise",
+        "value": "transform to the task button's box + opacity 0.2, 240ms cubic-bezier(.4,0,.7,1); then visibility hidden",
+        "purpose": "Frame: minimise; the site keeps its scroll position."
+      },
+      {
+        "name": "desk-close",
+        "value": "opacity 0 + scale(.98), 140ms ease-in",
+        "purpose": "Frame: close window."
+      },
+      {
+        "name": "desk-balloon",
+        "value": "opacity 0 + translateY(6px) to none, 220ms ease-out; clears after 9s (availability 10s, secret code 4s)",
+        "purpose": "Frame: tray balloon."
+      },
+      {
+        "name": "desk-flyout",
+        "value": "hover opens after 120ms, closes after 300ms (fine pointer); click toggles",
+        "purpose": "Frame: 'Todos los juegos' cascade."
+      },
+      {
+        "name": "desk-welcome",
+        "value": "fade in 200ms, hold 1.5s or click, fade out 450ms ease",
+        "purpose": "Frame: welcome screen after 'Reiniciar' only."
+      },
+      {
+        "name": "desk-burst",
+        "value": "56 rotated 9px squares, 1.2s cubic-bezier(0.23, 1, 0.32, 1), colours #316ac5 #f2b84b #fff #3cc45c #e8663f",
+        "purpose": "Frame: secret-code easter egg; not a precedent."
+      },
+      {
+        "name": "desk-reduced-motion",
+        "value": "durations 0.01ms, one iteration; window, balloon and welcome appear without animation; welcome and burst skipped",
+        "purpose": "Frame: prefers-reduced-motion: reduce."
+      }
     ],
     "breakpoints": [
-      { "name": "ficha-stack-pinned", "value": "1100px" },
-      { "name": "grid-2col", "value": "1000px" },
-      { "name": "pin-threshold", "value": "900px (min-width 900px and min-height 620px pins; max-width 899px stacks the hero)" },
-      { "name": "nav-collapse", "value": "820px" },
-      { "name": "mobile", "value": "720px" },
-      { "name": "narrow", "value": "560px" }
+      {
+        "name": "ficha-stack-pinned",
+        "value": "1100px"
+      },
+      {
+        "name": "grid-2col",
+        "value": "1000px"
+      },
+      {
+        "name": "pin-threshold",
+        "value": "900px (min-width 900px and min-height 620px pins; max-width 899px stacks the hero)"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "820px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "narrow",
+        "value": "560px"
+      },
+      {
+        "name": "desk-maximise",
+        "value": "1100px (window opens maximised below this width)"
+      },
+      {
+        "name": "desk-touch",
+        "value": "max-width 759px or max-height 499px (window fills the desktop, 40px taskbar, 4-column icons)"
+      }
+    ],
+    "fonts": [
+      {
+        "name": "DejaVu Sans Condensed",
+        "weights": [
+          400,
+          700
+        ],
+        "src": "local() first, then assets/fonts/dejavu-sans-condensed.woff2 and assets/fonts/dejavu-sans-condensed-bold.woff2",
+        "subset": "Latin-1 plus a few punctuation and arrow glyphs, about 13 KB each",
+        "display": "swap",
+        "license": "assets/fonts/DejaVu-LICENSE.txt (Bitstream Vera; DejaVu changes public domain)",
+        "purpose": "Frame fallback at the end of --ui and --title; downloaded only where none of the era families exists (Android, Linux); no request on Windows."
+      }
+    ],
+    "gradients": [
+      {
+        "name": "bar",
+        "value": "linear-gradient(180deg, #3d8cff 0%, #1f72f6 7%, #0759e8 22%, #0153e4 52%, #0360f4 84%, #0a59d6 95%, #003cc2 100%)",
+        "purpose": "Active title bar."
+      },
+      {
+        "name": "bar-off",
+        "value": "linear-gradient(180deg, #a9c2f3 0%, #95b2ee 9%, #7f9fe7 50%, #8aa8eb 85%, #7894d4 100%)",
+        "purpose": "Inactive title bar."
+      },
+      {
+        "name": "btn",
+        "value": "linear-gradient(180deg, #6b9cf8 0%, #3a78f2 40%, #1c5ae4 55%, #2f6cf0 85%, #4a85f6 100%)",
+        "purpose": "Minimise and maximise controls."
+      },
+      {
+        "name": "btn-close",
+        "value": "linear-gradient(180deg, #f2a083 0%, #e86a43 40%, #d6491f 55%, #e15f37 85%, #ec7d58 100%)",
+        "purpose": "Close control; balloon close on hover."
+      },
+      {
+        "name": "start",
+        "value": "linear-gradient(180deg, #4aa64a 0%, #6cc46c 7%, #45a545 18%, #389838 55%, #2f8c2f 88%, #256f25 100%)",
+        "purpose": "Start button."
+      },
+      {
+        "name": "start-down",
+        "value": "linear-gradient(180deg, #2c7c2c 0%, #2f8a2f 40%, #3a993a 100%)",
+        "purpose": "Start button while the menu is open."
+      },
+      {
+        "name": "taskbar-bg",
+        "value": "linear-gradient(180deg, #3a7be6 0%, #5c9bf0 4%, #2a69e0 8%, #2560dc 14%, #245edb 50%, #2259d4 86%, #1a45ae 100%)",
+        "purpose": "Taskbar."
+      },
+      {
+        "name": "tray-bg",
+        "value": "linear-gradient(180deg, #0d64c7 0%, #18a7ee 5%, #1aa9f2 9%, #1396ea 15%, #128fe6 50%, #0f87e2 86%, #0b62c8 100%)",
+        "purpose": "Tray."
+      },
+      {
+        "name": "sm-band",
+        "value": "linear-gradient(180deg, #2a7be4 0%, #1462d2 12%, #0f5bcc 40%, #1b6ad8 70%, #2c7fe4 90%, #1a62cc 100%)",
+        "purpose": "Start-menu header and footer bands."
+      },
+      {
+        "name": "task",
+        "value": "linear-gradient(180deg, #4b95f7 0%, #3c84f2 45%, #3276ea 100%); active linear-gradient(180deg, #1c4cb5, #1e52bd)",
+        "purpose": "Task button."
+      },
+      {
+        "name": "dialog-button",
+        "value": "linear-gradient(180deg, #fff 0%, #f6f5f0 60%, #e3e0d5 100%); pressed linear-gradient(180deg, #e3e0d5, #f1f0ea)",
+        "purpose": "Dialog push button."
+      },
+      {
+        "name": "status-dot",
+        "value": "linear-gradient(180deg, #a8f0b8, #3cc45c 55%, #23963e), ring #1b7a33",
+        "purpose": "Availability dot."
+      },
+      {
+        "name": "wallpaper",
+        "value": "assets/fondo-escritorio.svg: sky #1d5ccc → #3b80e0 → #86bcf1 → #cfe7fa; back hill #8fcf6a → #4d9634; front hill #8bd14b → #5fb12e → #3e8a1f → #235f17; grass wave lines from the site's wave function (two summed sines, period 1440)",
+        "purpose": "Desktop wallpaper, cover, anchored centre-bottom, over a #3b80e0 fill."
+      },
+      {
+        "name": "classic-scrollbar",
+        "value": "track linear-gradient(90deg, #ebeae2, #fbfbf8 45%, #f1f0ea); thumb and arrows linear-gradient(90deg, #cbd9fb, #c0d2fa 50%, #b1c7f6), border #9fb6ee, 3px, inset 1px 1px 0 #fff, inset -1px -1px 0 #dbe5fd; 17px",
+        "purpose": "The site's scrollbar inside the window, fine pointers only (html.in-window)."
+      }
     ]
   },
   "components": [
@@ -151,12 +1136,75 @@
       "description": "Contacto's copy-to-clipboard address on a panel.",
       "html": "<button class=\"ds-email\"><span>nombre@correo.com</span><span class=\"ds-email-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg></span></button>",
       "css": ".ds-email{display:inline-flex;align-items:center;gap:14px;padding:16px 24px;border:1px solid #263b5b;border-radius:6px;background:#13203a;color:#edf3fb;font:400 clamp(1.02rem,2.6vw,1.35rem) var(--font,'Outfit',system-ui,sans-serif);cursor:pointer;transition:border-color .2s ease,transform 160ms cubic-bezier(.23,1,.32,1)}.ds-email-icon{display:inline-flex;color:#7fb4f2}.ds-email-icon svg{width:1.1em;height:1.1em}.ds-email:hover{border-color:#7fb4f2}.ds-email:active{transform:scale(.97)}.ds-email:focus-visible{outline:2px solid #7fb4f2;outline-offset:3px}"
+    },
+    {
+      "name": "Window",
+      "kind": "custom",
+      "refersTo": "desk-window",
+      "description": "Frame: the one window, open on arrival; glossy title bar with FP mark and controls, beige menu bar, Night River view, status bar.",
+      "html": "<section class=\"ds-win\"><header class=\"ds-win-bar\"><span class=\"ds-fp\"><svg viewBox=\"0 0 24 24\"><rect x=\"1\" y=\"1\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#0d1828\" stroke=\"#7fb4f2\" stroke-width=\"1.6\"/><text x=\"12\" y=\"15.8\" text-anchor=\"middle\" font-family=\"Tahoma, Verdana, sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#7fb4f2\">FP</text></svg></span><h2>Francisco Peret — Portfolio</h2><button class=\"ds-ctl\" aria-label=\"Minimizar\"><svg viewBox=\"0 0 13 13\"><path d=\"M3 10h5\" stroke=\"#fff\" stroke-width=\"2.6\"/></svg></button><button class=\"ds-ctl\" aria-label=\"Maximizar\"><svg viewBox=\"0 0 13 13\"><rect x=\"2.2\" y=\"2.2\" width=\"8.6\" height=\"8.6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\"/><path d=\"M2.2 3.2h8.6\" stroke=\"#fff\" stroke-width=\"2.4\"/></svg></button><button class=\"ds-ctl ds-ctl-close\" aria-label=\"Cerrar\"><svg viewBox=\"0 0 13 13\"><path d=\"M3 3l7 7M10 3l-7 7\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></button></header><nav class=\"ds-menubar\"><button>Archivo</button><button>Ver</button><button>Ir a</button><button>Favoritos</button><button>Ayuda</button></nav><div class=\"ds-view\"></div><footer class=\"ds-status\"><span class=\"ds-cell ds-cell-main\">Proyectos</span><span class=\"ds-cell\">Listo</span></footer></section>",
+      "css": ".ds-win{display:flex;flex-direction:column;width:420px;padding:0 4px 4px;border-radius:8px 8px 0 0;background:linear-gradient(90deg,#0838c8,#0b4fd6 4px,#0b4fd6 calc(100% - 4px),#0838c8);box-shadow:0 0 0 1px #0a2f9e,4px 8px 26px -6px rgb(0 0 0 / .45);font:12px/1.4 Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif}.ds-win-bar{display:flex;align-items:center;gap:6px;height:30px;margin:0 -4px;padding:0 5px 0 7px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#3d8cff 0%,#1f72f6 7%,#0759e8 22%,#0153e4 52%,#0360f4 84%,#0a59d6 95%,#003cc2 100%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .35);color:#fff}.ds-fp{width:16px;height:16px}.ds-fp svg,.ds-ctl svg{display:block;width:100%;height:100%}.ds-win-bar h2{flex:1;margin:0;font:700 13px/1 'Trebuchet MS',Tahoma,'Segoe UI','DejaVu Sans Condensed',sans-serif;letter-spacing:.2px;text-shadow:1px 1px 0 #0b2a8f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-ctl{display:grid;place-items:center;width:21px;height:21px;padding:3px;border:1px solid #fff;border-radius:3px;background:linear-gradient(180deg,#6b9cf8 0%,#3a78f2 40%,#1c5ae4 55%,#2f6cf0 85%,#4a85f6 100%);box-shadow:inset 0 0 0 1px rgb(0 30 120 / .25);cursor:pointer}.ds-ctl-close{background:linear-gradient(180deg,#f2a083 0%,#e86a43 40%,#d6491f 55%,#e15f37 85%,#ec7d58 100%)}.ds-ctl:hover{filter:brightness(1.15)}.ds-ctl:active{filter:brightness(.85)}.ds-ctl:focus-visible{outline:1px dotted #fff;outline-offset:1px}.ds-menubar{display:flex;height:22px;padding:1px 2px;background:#ece9d8;border-bottom:1px solid #d5d0bd}.ds-menubar button{padding:0 7px;border:0;background:none;font:inherit;line-height:20px;color:#000}.ds-menubar button:hover,.ds-menubar button:focus-visible{background:#316ac5;color:#fff;outline:none}.ds-view{height:160px;background:#0d1828}.ds-status{display:flex;gap:2px;height:23px;padding:2px 0 1px 2px;border-top:1px solid #fff;background:#ece9d8}.ds-cell{display:flex;align-items:center;padding:0 7px;border:1px solid;border-color:#a5a28f #fff #fff #a5a28f}.ds-cell-main{flex:1}"
+    },
+    {
+      "name": "Start Button",
+      "kind": "button",
+      "refersTo": "desk-start-button",
+      "description": "Frame: green glossy pill flat on the left with the FP mark and italic 'inicio'.",
+      "html": "<button class=\"ds-start\" aria-expanded=\"false\"><span class=\"ds-fp\"><svg viewBox=\"0 0 24 24\"><rect x=\"1\" y=\"1\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#0d1828\" stroke=\"#7fb4f2\" stroke-width=\"1.6\"/><text x=\"12\" y=\"15.8\" text-anchor=\"middle\" font-family=\"Tahoma, Verdana, sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#7fb4f2\">FP</text></svg></span>inicio</button>",
+      "css": ".ds-start{display:flex;align-items:center;gap:6px;height:30px;padding:0 20px 1px 9px;border:0;border-radius:0 11px 11px 0;background:linear-gradient(180deg,#4aa64a 0%,#6cc46c 7%,#45a545 18%,#389838 55%,#2f8c2f 88%,#256f25 100%);box-shadow:inset -2px -1px 3px rgb(0 0 0 / .25),inset 0 1px 0 rgb(255 255 255 / .35),2px 0 3px -1px rgb(0 0 0 / .45);color:#fff;font:italic 700 18px/1 'Trebuchet MS',Tahoma,'Segoe UI','DejaVu Sans Condensed',sans-serif;text-shadow:1px 1px 2px rgb(0 0 0 / .55);cursor:pointer}.ds-start .ds-fp{width:20px;height:20px;filter:drop-shadow(1px 1px 1px rgb(0 0 0 / .4))}.ds-start .ds-fp svg{display:block;width:100%;height:100%}.ds-start:hover{filter:brightness(1.08)}.ds-start:active,.ds-start[aria-expanded=\"true\"]{background:linear-gradient(180deg,#2c7c2c 0%,#2f8a2f 40%,#3a993a 100%);box-shadow:inset 1px 2px 4px rgb(0 0 0 / .45)}.ds-start:focus-visible{outline:1px dotted #fff;outline-offset:-4px}"
+    },
+    {
+      "name": "Taskbar with Task Button and Tray",
+      "kind": "nav",
+      "refersTo": "desk-taskbar",
+      "description": "Frame: blue taskbar, the window's task button (active pressed) and the lighter tray with availability dot and clock.",
+      "html": "<nav class=\"ds-taskbar\"><div class=\"ds-apps\"><button class=\"ds-task is-active\">Francisco Peret — Portfolio</button></div><div class=\"ds-tray\"><span class=\"ds-dot\"></span><span>18:42</span></div></nav>",
+      "css": ".ds-taskbar{display:flex;align-items:stretch;width:520px;height:30px;background:linear-gradient(180deg,#3a7be6 0%,#5c9bf0 4%,#2a69e0 8%,#2560dc 14%,#245edb 50%,#2259d4 86%,#1a45ae 100%);font:12px Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;color:#fff}.ds-apps{flex:1;display:flex;padding:3px 6px 3px 10px}.ds-task{width:210px;padding:0 9px;border:0;border-radius:3px;background:linear-gradient(180deg,#4b95f7 0%,#3c84f2 45%,#3276ea 100%);box-shadow:inset 1px 1px 0 rgb(255 255 255 / .3),inset -1px -1px 0 rgb(0 0 60 / .25);color:#fff;font:inherit;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.ds-task:hover{filter:brightness(1.1)}.ds-task.is-active{background:linear-gradient(180deg,#1c4cb5,#1e52bd);box-shadow:inset 1px 1px 2px rgb(0 0 0 / .5),inset -1px -1px 0 rgb(255 255 255 / .12);filter:none}.ds-task:focus-visible{outline:1px dotted #fff;outline-offset:-3px}.ds-tray{display:flex;align-items:center;gap:9px;padding:0 12px 0 11px;border-left:1px solid #0b3a9c;background:linear-gradient(180deg,#0d64c7 0%,#18a7ee 5%,#1aa9f2 9%,#1396ea 15%,#128fe6 50%,#0f87e2 86%,#0b62c8 100%);box-shadow:inset 1px 0 0 #22b8fb;font-variant-numeric:tabular-nums}.ds-dot{width:9px;height:9px;border:1px solid #1b7a33;border-radius:50%;background:linear-gradient(180deg,#a8f0b8,#3cc45c 55%,#23963e);width:11px;height:11px;border-color:#0f5f27}"
+    },
+    {
+      "name": "Start Menu",
+      "kind": "custom",
+      "refersTo": "desk-start-menu",
+      "description": "Frame: header band, programs column on white, places column on Places Blue, footer band.",
+      "html": "<div class=\"ds-sm\"><div class=\"ds-sm-head\"><span class=\"ds-sm-avatar\"></span><div><p class=\"ds-sm-name\">Francisco Peret</p><p class=\"ds-sm-role\">Game Developer</p></div></div><div class=\"ds-sm-body\"><ul><li><button class=\"ds-sm-item\"><strong>Proyectos</strong><small>Mis juegos</small></button></li><li><button class=\"ds-sm-item\"><strong>Habilidades</strong><small>Motores y lenguajes</small></button></li></ul><ul class=\"ds-sm-places\"><li><button class=\"ds-sm-item\">CV.pdf</button></li><li><button class=\"ds-sm-item\">Contacto</button></li></ul></div><div class=\"ds-sm-foot\"><button>Apagar</button></div></div>",
+      "css": ".ds-sm{width:400px;border:1px solid #0b3a9c;border-radius:8px 8px 0 0;background:#fff;box-shadow:2px -2px 8px rgb(0 0 0 / .45);font:12px Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif}.ds-sm-head{position:relative;display:flex;align-items:center;gap:10px;height:64px;padding:0 10px;border-radius:7px 7px 0 0;background:linear-gradient(180deg,#2a7be4 0%,#1462d2 12%,#0f5bcc 40%,#1b6ad8 70%,#2c7fe4 90%,#1a62cc 100%);color:#fff}.ds-sm-head::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#f4a35f 25%,#f4a35f 75%,transparent)}.ds-sm-avatar{width:48px;height:48px;border:2px solid #fff;border-radius:4px;background:#0d1828}.ds-sm-name{margin:0;font:700 15px/1.2 'Trebuchet MS',Tahoma,'Segoe UI','DejaVu Sans Condensed',sans-serif;text-shadow:1px 1px 2px rgb(0 0 0 / .5)}.ds-sm-role{margin:0;color:#e2ecff;font-size:11px}.ds-sm-body{display:grid;grid-template-columns:1fr 1fr}.ds-sm-body ul{display:flex;flex-direction:column;gap:1px;margin:0;padding:6px 4px;list-style:none}.ds-sm-places{background:#d3e5fa;border-left:1px solid #95bdee}.ds-sm-item{display:block;width:100%;padding:3px 6px;border:0;background:none;color:#000;font:inherit;text-align:left;cursor:pointer}.ds-sm-item strong{display:block}.ds-sm-item small{display:block;color:#5f5f5f;font-size:11px}.ds-sm-places .ds-sm-item{color:#0a246a;font-weight:700}.ds-sm-item:hover,.ds-sm-item:focus-visible{background:#316ac5;color:#fff;outline:none}.ds-sm-item:hover small,.ds-sm-item:focus-visible small{color:#e3ebfb}.ds-sm-foot{display:flex;justify-content:flex-end;height:42px;padding:0 8px;background:linear-gradient(180deg,#2a7be4 0%,#1462d2 12%,#0f5bcc 40%,#1b6ad8 70%,#2c7fe4 90%,#1a62cc 100%)}.ds-sm-foot button{margin:auto 0;padding:3px 7px;border:0;border-radius:3px;background:none;color:#fff;font:inherit;cursor:pointer}.ds-sm-foot button:hover,.ds-sm-foot button:focus-visible{background:rgb(255 255 255 / .16);outline:none}"
+    },
+    {
+      "name": "Dialog Button",
+      "kind": "button",
+      "refersTo": "desk-dialog-button",
+      "description": "Frame: the era's push button in message and shut-down dialogs.",
+      "html": "<button class=\"ds-xpbtn\">Aceptar</button>",
+      "css": ".ds-xpbtn{min-width:75px;height:23px;padding:0 12px;border:1px solid #003c74;border-radius:3px;background:linear-gradient(180deg,#fff 0%,#f6f5f0 60%,#e3e0d5 100%);color:#000;font:12px Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;cursor:pointer}.ds-xpbtn:hover{box-shadow:inset 0 1px 0 #fff0cf,inset 0 -2px 0 #f5b546,inset 1px 0 0 #fbd889,inset -1px 0 0 #fbd889}.ds-xpbtn:focus-visible{outline:1px dotted #000;outline-offset:-4px;box-shadow:inset 0 0 0 1px #9dbbeb,inset 0 -2px 0 #6c95dc}.ds-xpbtn:active{background:linear-gradient(180deg,#e3e0d5,#f1f0ea)}"
+    },
+    {
+      "name": "Desktop Icon",
+      "kind": "custom",
+      "refersTo": "desk-icon",
+      "description": "Frame: 40px hand-drawn icon over a shadowed white label; the selected label takes Selection Blue.",
+      "html": "<button class=\"ds-dicon\"><span class=\"ds-dicon-ico\"><svg viewBox=\"0 0 48 48\"><defs><linearGradient id=\"dsb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6d27a\"/><stop offset=\"1\" stop-color=\"#d99f33\"/></linearGradient><linearGradient id=\"dsf\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fdeaa9\"/><stop offset=\".5\" stop-color=\"#f6cf63\"/><stop offset=\"1\" stop-color=\"#e8b240\"/></linearGradient></defs><path d=\"M4 11a3 3 0 0 1 3-3h11l4 4h19a3 3 0 0 1 3 3v24a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z\" fill=\"url(#dsb)\" stroke=\"#a8781a\"/><path d=\"M3.5 21a3 3 0 0 1 3-3h35a3 3 0 0 1 3 3l-1.6 17.2a3 3 0 0 1-3 2.8H8.1a3 3 0 0 1-3-2.8z\" fill=\"url(#dsf)\" stroke=\"#b8861c\"/></svg></span><span class=\"ds-dicon-label\">Mis juegos</span></button>",
+      "css": ".ds-dicon{display:flex;flex-direction:column;align-items:center;gap:3px;width:84px;padding:3px 2px;border:0;background:#3b80e0;color:#fff;font:12px/1.2 Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;cursor:pointer}.ds-dicon-ico{width:40px;height:40px;filter:drop-shadow(1px 2px 1px rgb(0 0 0 / .35))}.ds-dicon-ico svg{display:block;width:100%;height:100%}.ds-dicon-label{padding:1px 3px;text-shadow:1px 1px 1px #000,0 0 3px rgb(0 0 0 / .55)}.ds-dicon:hover .ds-dicon-label{text-decoration:underline}.ds-dicon:focus-visible{outline:none}.ds-dicon:focus-visible .ds-dicon-label{background:#316ac5;text-shadow:none;outline:1px dotted #fff}.ds-dicon:focus-visible .ds-dicon-ico{filter:drop-shadow(1px 2px 1px rgb(0 0 0 / .35)) brightness(.78) sepia(.7) hue-rotate(178deg) saturate(2.6)}"
+    },
+    {
+      "name": "Balloon",
+      "kind": "custom",
+      "refersTo": "desk-balloon",
+      "description": "Frame: tray notice with a tail; opens from the tray dot, on closing the window and for the secret code; never on arrival.",
+      "html": "<div class=\"ds-balloon\" role=\"status\"><p class=\"ds-balloon-title\"><span class=\"ds-dot\"></span>Disponible</p><p>Abierto a mi primera experiencia profesional. Escribime a <a href=\"#\">nombre@correo.com</a>.</p><button class=\"ds-balloon-x\" aria-label=\"Cerrar aviso\"><svg viewBox=\"0 0 10 10\"><path d=\"M2 2l6 6M8 2 2 8\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></button></div>",
+      "css": ".ds-balloon{position:relative;width:300px;padding:9px 28px 11px 11px;border:1px solid #000;border-radius:8px;background:#ffffe1;box-shadow:3px 3px 6px rgb(0 0 0 / .3);font:12px/1.4 Tahoma,'Segoe UI',Verdana,Geneva,'DejaVu Sans Condensed',sans-serif;color:#000}.ds-balloon p{margin:0}.ds-balloon::before,.ds-balloon::after{content:'';position:absolute;width:0;height:0;border-style:solid}.ds-balloon::before{right:26px;bottom:-13px;border-width:13px 0 0 15px;border-color:#000 transparent transparent}.ds-balloon::after{right:27px;bottom:-11px;border-width:11px 0 0 13px;border-color:#ffffe1 transparent transparent}.ds-balloon .ds-balloon-title{display:flex;align-items:center;gap:6px;margin-bottom:4px;font-weight:700}.ds-balloon a{color:#0b46c2}.ds-dot{width:9px;height:9px;border:1px solid #1b7a33;border-radius:50%;background:linear-gradient(180deg,#a8f0b8,#3cc45c 55%,#23963e)}.ds-balloon-x{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:16px;height:16px;padding:3px;border:1px solid #a7a7a7;border-radius:3px;background:#ffffe1;color:#555;cursor:pointer}.ds-balloon-x svg{width:9px;height:9px}.ds-balloon-x:hover{border-color:#c4452a;background:linear-gradient(180deg,#f2a083 0%,#e86a43 40%,#d6491f 55%,#e15f37 85%,#ec7d58 100%);color:#fff}.ds-balloon-x:focus-visible{outline:1px dotted #000;outline-offset:1px}"
     }
   ],
   "narrative": {
-    "northStar": "The Night-Sea Boot Sequence",
-    "overview": "The materials are Francisco's itch.io page (franpe.itch.io): a deep night-navy ground, thin pale-blue wave lines, a line-drawn mate gourd, pale blue-grey Outfit type and a small diamond. The composition is not the itch page. It is a game booting up: a title screen over a live sea of lines, its text set as one block centred on the screen but left-aligned inside, which the scroll tilts into perspective until the player card is dealt up out of the water and a HUD prompt invites the player in. The rest of the page keeps that editorial left axis: thin headings that slide up from a mask with a rule running out to a diamond, and boxed project cards that tilt and sink under the cursor like physical cards.\n\nDensity is calm and generous, on one strong left axis. Display type is thin (Outfit 200) and very large; informational and interactive type is 400–600. Structure is drawn with 1px hairlines and tonal panels. Line work in the single sky-blue accent is the decoration: the sea, the mate, rules, diamonds. Light is not a surface treatment; it exists only where the cursor is (the sea's cursor light, the Contacto light, the card glare). Screenshots and video are the proof and carry the most colour.\n\nDark only, by the user's decision. The user's revision-2 direction rejects reproducing the itch banner layout and the centred-hero template; the near-black + neon-lime developer palette remains an anti-reference.",
+    "northStar": "The Program Already Running (frame), wrapping The Night-Sea Boot Sequence (site)",
+    "overview": "The system has two layers. The outer layer, the frame (`index.html`, `css/escritorio.css`, `js/escritorio.js`, `assets/fondo-escritorio.svg`), is an original early-2000s desktop: a hand-drawn sky-and-hill wallpaper, glossy blue window chrome, beige menu and status bars, a green start button, a blue taskbar and tray. The inner layer, the site (`portfolio.html`, `css/style.css`, `js/main.js`), is the dark night-sea portfolio, loaded unchanged in the frame's one window as `portfolio.html?ventana`. The frame wraps the site; it never restyles it. The site also works on its own as `portfolio.html`.\n\nThe frame is a program already running: the window is open at first paint, maximised or nearly so, showing the site's hero with nothing in front of it. Everything around it (desktop icons, the start menu and its cascading games list, the window's menus, the tray, the status bar) is a shortcut into that same scrolling page or into the site's own project modal. Nothing has to be opened to be read. The frame is light, glossy and dense in the manner of its era (12px Tahoma, 1px bevels, gradient sheens); the site keeps its dark, calm, generous voice inside. The FP mark (a Night River square with a Sky stroke and Sky \"FP\") is the bridge: it is the only frame artwork drawn in the site's palette, and it sits on the start button, the window's title bar and its task button.\n\nEverything in the frame is original. The wallpaper, the 48px icons, the window controls and the start mark are drawn in SVG for this portfolio; there is no operating-system logo, no stock wallpaper photograph and no real product name. The grass of the wallpaper carries the site's own wave lines (two summed sines, period 1440), so the outer world is drawn with the inner world's line.\n\nThe materials are Francisco's itch.io page (franpe.itch.io): a deep night-navy ground, thin pale-blue wave lines, a line-drawn mate gourd, pale blue-grey Outfit type and a small diamond. The composition is not the itch page. It is a game booting up: a title screen over a live sea of lines, its text set as one block centred on the screen but left-aligned inside, which the scroll tilts into perspective until the player card is dealt up out of the water and a HUD prompt invites the player in. The rest of the page keeps that editorial left axis: thin headings that slide up from a mask with a rule running out to a diamond, and boxed project cards that tilt and sink under the cursor like physical cards.\n\nDensity is calm and generous, on one strong left axis. Display type is thin (Outfit 200) and very large; informational and interactive type is 400–600. Structure is drawn with 1px hairlines and tonal panels. Line work in the single sky-blue accent is the decoration: the sea, the mate, rules, diamonds. Light is not a surface treatment; it exists only where the cursor is (the sea's cursor light, the Contacto light, the card glare). Screenshots and video are the proof and carry the most colour.\n\nDark only, by the user's decision. The user's revision-2 direction rejects reproducing the itch banner layout and the centred-hero template; the near-black + neon-lime developer palette remains an anti-reference.",
     "keyCharacteristics": [
+      "Two layers: a light, glossy early-2000s desktop frame around the unchanged dark night-sea site.",
+      "The window is open on arrival with nothing over it; no splash, no file to open.",
+      "Glossy multi-stop gradients for chrome (title bar, start button, taskbar, tray), flat beige for menu and status bars.",
+      "One selection colour, Selection Blue, for every hover, focus and selected state in the frame.",
+      "Tahoma 12px for UI, Trebuchet MS bold for titles, italic bold Trebuchet for \"inicio\" and the welcome word.",
+      "Hand-drawn 48px SVG icons with top sheen; the wallpaper's grass carries the identity's wave lines.",
+      "The FP mark (Night River + Sky) is the one place the site's palette appears in the frame chrome.",
       "Night-navy ground, tonal panels, 1px hairlines; one sky-blue accent; gold and green for status only.",
       "Outfit throughout: 200 for display and headings, 300 for leads and sub-heads, 400–600 for UI.",
       "One left axis: the hero title column, section headings, the dealt Ficha and the HUD prompt all start on the container's left edge.",
@@ -166,15 +1214,65 @@
       "Motion is slow and eased, scrubbed by scroll where it narrates, paused offscreen, and removed under reduced motion."
     ],
     "rules": [
-      { "name": "The One Sky Rule", "body": "Sky Link is the only hue for emphasis, line work and interaction. Gold and green appear only as status dots; the Konami confetti is an easter egg, not a precedent.", "section": "colors" },
-      { "name": "The Hairline Rule", "body": "Borders are 1px Hairline. Hover and selection move the border toward Sky (cards to Sky at 45%); they never thicken it.", "section": "colors" },
-      { "name": "The Thin Title Rule", "body": "Anything read as a title (hero name, section headings, Contacto) is Outfit 200. Weight rises only as text becomes informational or interactive.", "section": "typography" },
-      { "name": "The Masked Line Rule", "body": "Display and headline text enter by sliding up from behind their own mask (overflow: clip), never by fading letters or blurring in.", "section": "typography" },
-      { "name": "The Cursor Light Rule", "body": "Light only exists under the pointer: the sea's cursor light (a soft Sky halo plus brightened strokes), the Contacto light (820px radial, screen blend), the card and Ficha glare (420px radial, screen blend). At rest nothing glows; no coloured shadows, outer glows or neon. All of it is off without a fine pointer or with reduced motion.", "section": "elevation" },
-      { "name": "The Dark Shadow Rule", "body": "Shadows are black, soft and negative-spread, and only under lifted or floating things.", "section": "elevation" }
+      {
+        "name": "The Selection Blue Rule",
+        "body": "In the frame, every hovered, focused or selected row (menu items, dropdown items, start-menu and flyout items, desktop icon labels) is a Selection Blue fill with white text. Glossy chrome (window controls, start button, task button) answers hover by brightening, not by changing colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bridge Rule",
+        "body": "The site's palette enters the frame only through the FP mark and the Night River ground behind the window and thumbnails; the frame enters the site only as the in-window classic scrollbar.",
+        "section": "colors"
+      },
+      {
+        "name": "The Native Type Rule",
+        "body": "Tahoma and Trebuchet (with the DejaVu Sans Condensed fallback) belong to the frame only; Outfit belongs to the site only. Neither crosses the window edge. New frame text uses the `--ui` or `--title` stack, never a bare family, so the fallback always applies.",
+        "section": "typography"
+      },
+      {
+        "name": "The Era Gloss Rule",
+        "body": "Frame chrome is lit from above: multi-stop vertical gradients with a white inset top line. Flat fills are reserved for the beige face, white menus and the cream balloon.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Sky Rule",
+        "body": "Sky Link is the only hue for emphasis, line work and interaction. Gold and green appear only as status dots; the Konami confetti is an easter egg, not a precedent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Borders are 1px Hairline. Hover and selection move the border toward Sky (cards to Sky at 45%); they never thicken it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Thin Title Rule",
+        "body": "Anything read as a title (hero name, section headings, Contacto) is Outfit 200. Weight rises only as text becomes informational or interactive.",
+        "section": "typography"
+      },
+      {
+        "name": "The Masked Line Rule",
+        "body": "Display and headline text enter by sliding up from behind their own mask (overflow: clip), never by fading letters or blurring in.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cursor Light Rule",
+        "body": "Light only exists under the pointer: the sea's cursor light (a soft Sky halo plus brightened strokes), the Contacto light (820px radial, screen blend), the card and Ficha glare (420px radial, screen blend). At rest nothing glows; no coloured shadows, outer glows or neon. All of it is off without a fine pointer or with reduced motion.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Dark Shadow Rule",
+        "body": "Shadows are black, soft and negative-spread, and only under lifted or floating things.",
+        "section": "elevation"
+      }
     ],
     "dos": [
-      "Do keep the page dark only, on Night River, as the user decided.",
+      "Do keep the window open on arrival with nothing in front of it; every desktop icon, start-menu item and menu entry jumps the same page or opens the site's own modal.",
+      "Do use Selection Blue with white text for every hovered, focused or selected row and icon label in the frame; let glossy chrome brighten on hover instead.",
+      "Do light frame chrome from above: multi-stop vertical gradients with a white inset top line, 1px bevels, soft black drop shadows.",
+      "Do set frame UI in 12px Tahoma and titles in bold Trebuchet MS through the `--ui` and `--title` stacks (DejaVu Sans Condensed fallback); keep Outfit inside the window.",
+      "Do draw new frame icons as original 48px SVG with gradient fills, a darker outline and a top sheen.",
+      "Do carry the FP mark (Night River + Sky) wherever the portfolio appears in the frame chrome.",
+      "Do keep the site dark only, on Night River, as the user decided.",
       "Do compose on the container's left axis: left-aligned headings with a Sky Line rule to a diamond, the hero title column on the left, the Ficha and HUD prompt on the same edge.",
       "Do set titles in Outfit 200 and bring them in from a mask; use 400–600 for UI.",
       "Do draw structure with 1px Hairline borders and tonal steps (ground, alt band, panel, raised panel).",
@@ -186,10 +1284,14 @@
       "Do put scroll-scrubbed motion behind `@supports` or a size/motion check and keep all content visible and unpinned without it."
     ],
     "donts": [
-      "Don't add a light theme.",
+      "Don't use any vendor's artwork in the frame: no operating-system logo, no stock wallpaper photo, no real product names.",
+      "Don't hide content behind files or folders, or put a splash, dialog or balloon over the window on arrival; the welcome screen is for \"Reiniciar\" only.",
+      "Don't restyle the site from the frame; the only in-window changes are the classic scrollbar on fine pointers, the moved mate and tilt and light off.",
+      "Don't bring the frame's blues, greens, beiges or Tahoma into the site beyond the in-window classic scrollbar, or Outfit into the frame chrome.",
+      "Don't add a light theme to the site; the frame's era chrome is the only light layer, and it stays outside the window.",
       "Don't centre the hero title or reproduce the itch banner layout; the itch page supplies materials, not composition.",
       "Don't use the near-black + neon-lime developer palette.",
-      "Don't add static glows, coloured shadows or neon; light appears only under the cursor, and blur only in the scrolled header.",
+      "Don't add static glows, coloured shadows or neon to the site; light appears only under the cursor, and blur only in the scrolled header.",
       "Don't use Ember Gold or Online Green as decoration; they mark status only.",
       "Don't place uppercase labels above section headings; labels name fields inside components."
     ]
